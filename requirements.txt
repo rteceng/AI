@@ -1,0 +1,25 @@
+py -3.12 -m venv venv 
+venv/Scripts/activate
+langchain
+langgraph 
+langchain-core
+langchain-community
+langchain-text-splitter
+langchain-groq
+langsmith
+dotenv
+langchain-openai
+sentence_transformers
+ipywidgets
+huggingface_hub hf_xet
+chromadb
+ollama
+requests
+ddgs 
+beautifulsoup4
+gradio ()
+streamlit
+nbconvert
+pypdf
+
+ChatGroq(model="openai/gpt-oss-120b")

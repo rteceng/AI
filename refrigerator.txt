@@ -1,0 +1,2374 @@
+Compressor Running but Not Cooling
+
+Introduction
+The compressor is the heart of your fridge. Diagnosing compressor issues starts with listening to your refrigerator — when and where does the sound appear? A stethoscope may help to answer these questions. Pull your fridge away from the wall and listen.
+
+If you can hear the compressor running but the fridge isn’t cooling, the problem is most likely either frost-clogged evaporator coils or a stuck or broken evaporator fan.
+If you hear constant and loud humming noise which doesn't shut off, your compressor may be broken or have a refrigerant leak.
+The Basics
+You may want to take a look at the component diagrams on our How a Refrigerator Works page, which will help you understand where all of the major components are so that you can more easily locate them.
+
+It's also important to perform regular fridge maintenance. Keep it running well with these tips.
+
+Before removing and replacing or continuity testing electrical components, power down the fridge. This will prevent damage to the components and prevent you from being electrocuted.
+
+If the fridge is pulled away from the wall, remove the plug.
+Otherwise, find the fridge’s circuit breaker in your breaker box and turn the circuit off.
+Check that the lights are off in in the fridge when you open the door
+Incorrectly Loaded or Overloaded Fridge
+The evaporator fan blows cold air around the freezer. Too much food or incorrectly placed food will block the vents and prevent proper temperature regulation. The refrigerator vents allow for airflow between the fridge and freezer compartments. The following tips may help your freezer maintain a safe temperature:
+
+Locate your evaporator fan and move frozen items further away.
+
+Unblock the vents. A rule of thumb for frost prevention is to stock enough food to fill the freezer while keeping an inch of space between the food and the walls.
+
+Incorrect Thermostat Setting
+If your refrigerator has a knob or dial that sets the temperature, check it out. Verify it is set on cold and hasn't been bumped or shifted positions. Use a thermometer if you don't have a digital thermostat display. The freezer should be around 0°F (-18°C); the fridge around 34°F(2°C)
+
+Reset Power
+You should try to reset the power to your fridge.
+
+Unplug your refrigerator. If the plug is too hard to reach, switch the circuit breaker off.
+
+Wait 5 minutes before returning power to the fridge.
+
+This will reset your fridge but some modes need to be manually disabled. (see the next step)
+
+Monitor temperature over the next 24 hours.
+
+Causes
+
+1
+Dirty Condenser Coils
+At the backside and bottom of your fridge are the condenser and its coils. Refrigerant passes through the coils which dissipates heat during the cooling cycle. As dust and debris pile onto the coils, the fridge becomes less efficient and the compressor must work harder to cool down. In some cases, the compressor may be running constantly in an attempt to cool the fridge.
+
+Pull your fridge out and inspect the coils.
+Your fridge may have an anti-tip bracket and can only be removed by pulling straight out from the wall.
+Clean dust off condenser coils and fan with a stiff brush and vacuum.
+Work carefully during this task and avoid bending or damaging the tubes.
+
+2
+Failed Condenser or Evaporator Fan Motor
+The condenser fan draws air over the compressor and through the condenser coils. If the fan motor isn't working normally, then the fridge won't cool properly. It's normally located at the bottom of the fridge and blows air onto the condenser coils.
+Check the fan blade for physical obstructions
+Rotate the fan by hand. If it doesn't spin freely, replace the motor.
+If it spins freely, test the motor for continuity. Replace the condenser fan motor with a new one if the continuity test fails.
+The evaporator fan draws air over the cooling coils and circulates this air within the fridge and freezer compartments. The evaporator fan should be running as long as the compressor motor is running. If your fridge only has one evaporator fan motor, it's located in the freezer compartment. When the fan fails, it won't circulate the cold air to the refrigerator. In this event, the freezer may still get cold while the refrigerator stays warm.
+Check the fan blade for physical obstructions.
+Note: The fan may not be running if it's iced up
+Rotate the fan by hand. If it doesn't spin freely, replace the motor.
+If it spins freely, test the motor for continuity. Replace the evaporator fan motor if the continuity test fails.
+An unusually noisy motor should be replaced as well.
+
+3
+Defrost System Malfunction
+If the evaporator cover in your freezer is covered in ice crystals, or otherwise frozen over, there's an issue with your defrost system.
+
+Defrost Type
+Frost-free appliances regulate temperature to prevent ice build-up. Automatic and adaptive defrost systems prevent and remove ice build-up by circulating heat as needed; automatic systems typically run on a timer, while adaptive systems use sensors to determine when to circulate the heat.
+Initial Troubleshooting
+The most modern freezers have an auto-defrost system. This defrost system has four main parts: a defrost heater, a bi-metal thermostat, an electronic control board, and a thermistor. Let's begin troubleshooting the defrost heater system.
+
+Test to see if the defrost heater works. Put your freezer into forced defrost mode. On some models this mode is entered by pushing the door sensor 5 times in 2 seconds. The controller will beep and the defrost mode will start. This mode can be exited by unplugging the fridge.
+If this procedure doesn't work, check the tech sheet located under or behind your fridge for your specific procedures.
+Check to see if the heater heats up.
+If it heats up, jump to the thermistor section.
+If it doesn't heat up, begin troubleshooting the system starting with the defrost heater.
+
+Defrost Thermal Fuse
+Like a breaker tripping under a power load, your thermal fuse may blow when your defrost system overheats. One sign that your fuse may have blown is your evaporator freezing over.
+
+Continuity test your fuse and replace it unit if the reading is more than 1Ω.
+
+5
+Faulty Defrost Heater
+The defrost heater melts frost off the evaporator fins. If the defrost heater fails, the frost stays put, and the entire evaporator eventually becomes ice.
+Locate the defrost heater. If you notice any bumps or cracks, replace immediately.
+Continuity test the heater. A resistance value outside 50-120Ω will need to be replaced with a new unit.
+
+6
+Faulty Defrost Timer
+The defrost timer is in charge of initiating 30 minute heating cycles every 10 hours of fridge run time. If this unit fails, your fridge will be stuck in either the heating or cooling cycle. It's time to test the defrost timer.
+
+In units with an adaptive defrost control board, you'll have to manually enable the defrost cycle.
+For some models turn the thermostat off for 15 seconds, then on for 5 seconds. Repeat this two more times, then turn the thermostat off.
+Defrost cycle should be turned on. Test temperature with a thermometer to see if your fridge is heating up.
+With a manual timer, test between terminals 1 and 4 for continuity.
+Continuity here means that the cooling cycle is operating.
+Rotate the manual dial until hearing a click. Now test between pins 1 and 2 for continuity. This means that the heating cycle is working, and there should be no continuity between pins 1 and 4.
+Replace timer with a new one if continuity tests fail, or fridge doesn't enter defrost mode.
+
+
+Temperature Control Thermostat Failure
+If the refrigerator still does not get cold enough, the temperature control thermostat (also called bi-metal thermostat) might be faulty. The thermostat allows power to flow through to the compressor, evaporator fan, and condenser fan. If the cooling system fans and compressor are running, but the refrigerator or freezer is not cooling correctly, check for an airflow or defrost system problem.
+
+Continuity test the thermostat.
+Make sure it's cold from the fridge or sitting in ice water.
+Replace with a new one if its resistance value is outside of 0-1Ω.
+
+Thermistor Failure
+Another problem that prevents your fridge from getting cold enough is a faulty thermistor. The thermistor is a sensor that monitors temperature. It is connected to the control board. If a thermistor is defective, the refrigerator may not cool (or may cool continuously). This is not likely if the compressor is running but the unit is not cooling.
+
+There may be up to four thermistors on your fridge:
+
+The fresh food compartment thermistor
+The fresh food defrost thermistor
+The freezer compartment thermistor
+The freezer defrost thermistor
+The compartment thermistors sense the air temperature in the compartment they are placed in. The defrost thermistors sense the evaporator temperature during a defrost cycle and prevent the defrost heater from overheating the evaporator. Since many refrigerators have evaporators in both the freezer and fresh food sections you can end up with four (or even five if the unit has an ambient air thermistor)
+Grab a multimeter and continuity test the thermistor. Place the thermistor tip into a cup of ice water made from ice, water (just enough to cover the ice) and salt. You will need to find information on the resistance value expected for your refrigerator's various thermistors at 32°F (0°C).
+
+Another possible cause is the defrost thermistor. This can keep the defrost cycle from running fully, allowing ice to build up, which will cause temperature problems in the refrigerator either because the evaporator in the freezer frosts up or because the fresh food compartment defrost is failing in a dual evaporator system.
+
+If the thermistors test ok go on to the next item.
+
+
+Temperature Control Board Failure
+If the refrigerator is not cold enough, the temperature control board might be defective. The temperature control board provides voltage to the fan motors and compressor. The electronic control board starts the defrost cycle and regulates how often they are triggered. If the control board fails, your fridge will not be able to defrost automatically.
+
+These boards are often misdiagnosed. Check all other components to be certain this is the cause of the problem.
+
+10
+Faulty Capacitor
+Since the compressor is likely running for the freezer to work, this isn't as likely a failure. If the capacitor has failed, the compressor will not be able to start and run as it should. Most newer refrigerators use a run capacitor, which stays in the circuit and improves the energy efficiency of the compressor. Some older refrigerators may have a start capacitor, which functions just at startup. These are not as common.
+
+You may be able to tell what kind you have by looking at a couple of factors. Many run capacitors are polymer-type capacitors with a small rectangular block shape. There are cylindrical run capacitors, but they are less common (some LG fridges have them). The capacitance values of run capacitors tend to be smaller on refrigerators, something between 10 and 22µF (µF stands for microfarads, also abbreviated MFD).
+Safely remove the capacitor and discharge with a discharge tool.
+
+On smaller capacitors, you can use a screwdriver with an insulated handle to discharge it. But be careful as capacitors increase in size.
+
+Test the capacitor with a capacitance meter; replace it if the value measured is outside the tolerance listed on the capacitor (usually +/- 5-10%).
+
+A very quick functional check for a capacitor is to set your multimeter to the continuity function with the beeper on. Connect the capacitor to the leads for a few seconds. Then, swap the leads to the opposite terminals. If the capacitor is at least storing some charge, you should get a short beep. This will not tell you if the capacitance is correct, only that the capacitor will store charge.
+
+When you replace a capacitor, get the exact type of the existing capacitor and the same capacitance value. You can safely use a capacitor with the same or higher voltage rating than the original.
+
+If everything checks out, go to the next item.
+
+
+11
+Refrigerant Leaks
+If there is a refrigerant leak, the fridge won't be able to maintain a proper temperature. Your compressor is likely running non-stop.
+
+Contact a service technician to inspect your compressor.
+This may result in refilling or replacing your refrigerant, or replacing the entire fridge.
+
+12
+Main Control Board Failure
+Finally, if the refrigerator won’t get cold enough, the main control board might be defective. This is not common.
+
+Check and test the defrost system, cooling fans, and cooling controls first.
+If none of the other components are defective, consider replacing the main control board.
+
+Faulty Compressor
+The compressor is your fridge's workhorse. By pressurizing the refrigerant, the compressor ultimately enables the evaporator to chill air. If the compressor is very noisy when you start it up, that's a bad sign, but give it 90 seconds or so to stabilize and get quieter.
+Test the compressor for continuity by following the video above.
+Resistance values vary based on the compressor.
+Values outside of the range or a short to ground will mean replacing the compressor with a new one, which is a costly repair.
+If your fridge is over a few years old, you may be better off replacing the fridge instead of the compressor.
+
+14
+Compressor Inverter Board Failure
+Modern refrigerator compressor technology has shifted from single-phase motors to 3-phase DC-controlled AC motors.
+
+This means that instead of the start relay assembly normally attached to the compressor pins — the start relay, overload relay, and overload capacitor — there is now a sealed motherboard and many wires. The inverter board modulates the power supplied to the compressor, allowing for more efficient operation.
+
+The inverter board must be tested by the process of elimination.
+
+First, test the input voltages. The inverter board will have both a 120V AC main power supply voltage and a 4-6V DC voltage from the main control board. Remember to make all voltage measurements with everything connected.
+If one of these voltages is missing, the inverter board will not work.
+Backtrack to find the issue. You could have a faulty wire harness connector, a bad motherboard, or another issue.
+Second, follow the compressor continuity testing from above to verify your compressor isn't shorted and is okay.
+If the compressor is fine, and the board input voltages are fine, then your inverter board has failed and needs replacing.
+
+
+
+Compressor Not Running
+
+Introduction
+The compressor is the heart of your fridge. Diagnosing compressor issues starts with listening to your refrigerator — when and where does the sound appear?
+
+If you hear no sounds and the compressor isn't running, or you hear a click, inspect the overload relay, start relay, and start capacitor.
+If you hear a constant, loud humming noise that doesn't shut off, your compressor may be broken or can't start.
+The Basics
+You may want to take a look at the component diagrams on our How a Refrigerator Works page, which will help you understand where all of the major components are so that you can more easily locate them.
+
+It's also important to perform regular fridge maintenance. Keep it running well with these tips.
+
+Before removing and replacing or continuity testing electrical components, power down the fridge. This will prevent damage to the components and prevent you from being electrocuted.
+
+If the fridge is pulled away from the wall, remove the plug.
+If the fridge is pulled away from the wall, remove the plug.
+Otherwise, find the fridge’s circuit breaker in your breaker box and turn the circuit off.
+Check that the lights are off in in the fridge when you open the door
+Reset Power
+When refrigerators experience temporary power outages, they may enter a safe mode. The safe mode protects the fridge's internal components from electrical overloading. You'll have to reset the power to your fridge.
+
+Unplug your refrigerator. If the plug is too hard to reach, switch the circuit breaker off.
+Wait 5 minutes before returning power to the fridge.
+Once power is back, open your freezer and push the light switch 3 times to trigger a cooling cycle.
+Monitor temperature over the next 24 hours.
+
+Causes
+
+1
+Dirty Condenser Coils
+At the backside and bottom of your fridge are the condenser and its coils. The refrigerant passes through the coils which dissipates heat during the cooling cycle. As dust and debris pile onto the coils, the fridge becomes less efficient the fridge must work hard to cool down. If these coils are very dirty the compressor can overheat and shut down.
+Pull your fridge out and inspect coils.
+Your fridge may have an anti-tip bracket and can only be removed by pulling straight out from the wall.
+Clean dust off condenser coils and fan with a stiff condenser coil brush and vacuum.
+Work carefully during this task and avoid bending or damaging the tubes.
+2
+Failed Condenser Fan Motor
+The condenser fan draws air over the compressor and through the condenser coils. If the fan motor isn't working normally, then the fridge won't cool properly, and the compressor can overheat with no air to cool it.
+Check the fan blade for physical obstructions. If the blades are cracked, splitting, or missing, replace the blades.
+Rotate the fan by hand. If it doesn't spin freely, replace the motor.
+If it spins freely, test the motor for continuity. Refrigerator Fans if the continuity test fails.
+Faulty Defrost Timer
+The defrost timer is in charge of initiating 30-minute heating cycles every 10 hours of fridge run time. If this unit fails, your fridge will be stuck in either the heating or cooling cycle. It's time to test the defrost timer. Your compressor won't run if the system is stuck in defrost, and it will likely also cause the bimetallic switch in the defrost system to open, or the thermal fuse (if present) will blow.
+
+In units with an adaptive defrost control board, you'll have to manually enable the defrost cycle.
+Turn the thermostat off for 15 seconds, then on for 5 seconds. Repeat this two more times, then turn the thermostat off.
+Defrost cycle should be turned on. Test the temperature with a thermometer to see if your fridge is heating up.
+With a manual timer, test between terminals 1 and 4 for continuity.
+Continuity here means that the cooling cycle is operating.
+Rotate the manual dial until hearing a click. Now test between pins 1 and 2 for continuity. This means that the heating cycle is working, and there should be no continuity between pins 1 and 4.
+Replace the timer with a new unit if continuity tests fail, or the fridge doesn't enter defrost mode.
+4
+Temperature Control Thermostat Failure
+If the compressor won't run, the temperature control thermostat (also called a bi-metal thermostat) might be faulty. The thermostat allows power to flow through to the compressor, evaporator fan, and condenser fan.
+
+Continuity test the thermostat.
+Make sure it's cold from the fridge or sitting in ice water.
+Replace with a new one if its resistance value is outside of 0-1Ω.
+
+Refrigerator Thermostats
+Find compatible replacement parts for your Refrigerator. All parts and fix kits are backed by the iFixit Quality Guarantee.
+
+Find Your Parts
+Select my model
+5
+Thermistor Failure
+Another problem that could prevent your compressor from running is a faulty thermistor. The thermistor is a sensor that monitors the air temperature. It is connected to the control board. If the thermistor is defective, the refrigerator may not cool, or can cool continuously until the compressor overheats.
+Grab a multimeter and continuity test the thermistor.  Place the thermistor tip into a cup of ice water made from ice, water (just enough to cover the ice) and salt. You will need to find information on the resistance value expected for your refrigerator's various thermistors at 32°F (0°C).
+
+If the thermistors test ok go on to the next item.
+Temperature Control Board Failure
+If the refrigerator is not cold enough, the temperature control board might be defective. The temperature control board provides the voltage to the fan motors and compressor. if the switches or relays on them fail, the compressor won't run.
+If the display LEDs or Temperature Setting button are not responding, it could signal that the board has failed.
+Remove the board from the fridge, and reconnect. Verify the wire connections are secure.
+Replace the temperature control board with a new unit.
+7
+Faulty Capacitor
+If the capacitor has failed, the compressor will not be able to start and run as it should. Most newer refrigerators use a run capacitor, which stays in the circuit and improves the energy efficiency of the compressor. Some older refrigerators may have a start capacitor, which functions just at startup. These are not as common.
+
+You may be able to tell what kind you have by looking at a couple of factors. Many run capacitors are polymer-type capacitors with a small rectangular block shape. There are cylindrical run capacitors, but they are less common (some LG fridges have them). The capacitance values of run capacitors tend to be smaller on refrigerators, something between 10 and 22µF (µF stands for microfarads, also abbreviated MFD).
+Safely remove the capacitor and discharge with a discharge tool.
+
+On smaller capacitors, you can use a screwdriver with an insulated handle to discharge it. But be careful as capacitors increase in size.
+
+Test the capacitor with a capacitance meter; replace it if the value measured is outside the tolerance listed on the capacitor (usually +/- 5-10%).
+
+A very quick functional check for a capacitor is to set your multimeter to the continuity function with the beeper on. Connect the capacitor to the leads for a few seconds. Then swap the leads to the opposite terminals. If the capacitor is at least storing some charge, you should get a short beep. This will not tell you if the capacitance is correct, only that the capacitor will store charge.
+
+When you replace a capacitor, get the exact type of the existing capacitor, and the same capacitance value. You can safely use a capacitor with the same or higher voltage rating than the original.
+
+If everything checks out, go to the next item.
+8
+Faulty Overload Relay
+The overload relay is a protection device in the compressor circuit and is often combined with the start relay. You can find it plugged directly into the side of the compressor. If the fans are running and your compressor won’t start, or if you hear a clicking sound from the unit follow the troubleshooting below.
+Safely remove the start relay assembly.
+Check the overload relay for signs of overheating or arcing.
+This may be a hot module, burnt, or rattles when shaken.
+Check for continuity with a multimeter.
+Flip the unit over and test again. If there's no continuity, replace the unit.
+9
+Faulty Start Relay
+The start relay is a small device mounted to the side of the compressor. It provides power to the run winding, along with the start winding, for a split second at startup to help get the compressor going. If the start relay is defective, the compressor may run intermittently or not at all, and the refrigerator will not get cold enough. The start relay should be replaced if defective.
+Safely remove the start relay assembly.
+Test Start Relay with a multimeter. View the video above and verify if your start relay is functioning.
+Replace the relay with a new one if it fails the testing or has a burnt odor. Depending on your start relay, you may have to test the start capacitor and overload relay first and use a process of elimination. If the other two components pass continuity tests, and your compressor isn't starting, try replacing your start relay.
+10
+Compressor Inverter Board Failure
+Modern refrigerator compressor technology has shifted from single-phase DC motors to 3-phase DC-controlled AC motors.
+
+What this means is that instead of the start relay assembly normally attached to the compressor pins — the start relay, overload relay, and overload capacitor — there is now a sealed motherboard and a lot of wires. The inverter board modulates the power supplied to the compressor and allows for more efficient operation.
+The inverter board must be tested by the process of elimination.
+
+First, test the input voltages. The inverter board will have both a 120V AC main power supply voltage and a 4-6V DC voltage from the main control board. Remember to make all voltage measurements with everything connected.
+If one of these voltages is missing, the inverter board will not work.
+Backtrack to find the issue. You could have a faulty wire harness connector, a bad motherboard, or another issue.
+Second, follow the compressor continuity testing from above to verify your compressor isn't shorted and is okay.
+If the compressor is fine, and the board input voltages are fine, then your inverter board has failed and needs replacing.
+1
+Faulty Compressor
+The compressor is your fridge's workhorse. By pressurizing the refrigerant, the compressor ultimately enables the evaporator to chill air.
+
+If it isn't running at all:
+
+Test the compressor for continuity. Resistance values vary based on the compressor, so view this video. Values outside of the range or a short to ground will mean replacing the compressor which is a costly repair. If your fridge is more than a few years old you're better off replacing the fridge instead of just the compressor.
+
+Test the compressor for continuity by following the video above.
+Resistance values vary based on the compressor.
+Values outside of the range or a short to ground will mean replacing the compressor, which is a costly repair.
+If your fridge is more than a few years old, you may be better off replacing the fridge instead of the compressor.
+12
+Main Control Board Failure
+Finally, if the compressor won't run, the main control board might be defective. This is not common. Check the defrost system, cooling fans, and cooling controls first.
+
+Fridge Not Cooling But Freezer Works
+
+The Basics
+Regular Maintenance
+Consider performing regular fridge maintenance as a first step. Try these refrigerator maintenance steps.
+
+This page varies from a similar problem, freezer not freezing, because this is the opposite set of symptoms — the freezer is freezing, and the refrigerator isn't cooling. Proceed with the fixes below if you feel you're in the right spot.
+
+Caution
+Before removing and replacing or continuity testing electrical components, power down the fridge. This will prevent damage to the components and prevent you from being electrocuted.
+
+If the fridge is pulled away from the wall, remove the plug.
+Otherwise, find the fridge’s circuit breaker in your breaker box and turn the circuit off.
+Check that the lights are off in in the fridge when you open the door
+
+Causes
+1
+Extreme External Temperatures
+Refrigerators perform best when located inside a home and at around 70°F (21°C). Locations considerably above this temperature like 90°F (31°C) affect the cooling capacity, and the fridge may not cool sufficiently.
+
+When in an unheated garage where the temperature drops below 36 degrees Fahrenheit (2 degrees Celsius), the refrigerator may shut down and stop cooling. This can lead to food thawing and warming inside the insulated fridge, especially in the freezer portion.
+
+Additionally, a fridge located in a warm room, under the sun, or near hot appliances like a range or oven, can experience difficulties cooling effectively.
+
+2
+Incorrectly Loaded or Overloaded Fridge
+The evaporator fan blows cold air around the freezer. While the freezer is more efficient when it is appropriately loaded with food, too much food or incorrectly placed food will block the vents and prevent proper temperature regulation. The refrigerator vents allow for airflow between the fridge and freezer compartments. Blocking these vents may result in many issues.
+
+Locate your evaporator fan and move frozen items further away.
+Unblock the vents. A rule of thumb for frost prevention is to stock enough food to fill the freezer while keeping an inch of space between the food and the walls.
+
+
+Incorrect Thermostat Setting
+If your refrigerator has a knob or dial that sets the temperature, check it out. Verify it is set on cold and hasn't been bumped or shifted positions. Your fridge should be set below 40 degrees Fahrenheit (4° C) and above 35°F (2°C). Use a thermometer if you don't have a digital thermostat display. The freezer should be around 0°F
+
+4
+Ice Buildup
+A buildup of ice on the evaporator will cause uneven temperatures. The freezer may still be cold, but the fresh food compartment may start to warm up. If you have a dual evaporator refrigerator, with one in the freezer and one in the fresh food compartment, go to the evaporator in the fresh food compartment. The fresh food evaporator controls that portion, so you don't need to check the freezer unit.
+
+To check on this, you will need to remove the evaporator cover in the rear of your freezer. If it doesn't come off easily, don't force it. You can try to run a Forced Defrost Cycle, but it might be easier to just manually defrost the unit.
+
+Use a steamer to remove ice on the evaporator coils. Do not use a heat gun, and avoid a hairdryer, as you can inadvertently warp plastic components unless you use great care. Further, a steamer is faster.
+
+If you don't have one, use large bowls of hot water placed in the bottom of the freezer.
+
+In any event, make sure your drain tube is not plugged. This can be a cause of the buildup. Here's a link to more information on unplugging your defrost drain.
+
+When you do these checks in the freezer, check the freezer door seals as well. Bad door seals will lead to excessive frost, which can turn into ice on the evaporator. Then the refrigerator doesn't get as cool because the evaporator fan doesn't circulate air through a chunk of ice.
+
+If there is no ice buildup, go to the next step.
+
+
+Dirty Condenser Coils
+At the backside and bottom of your fridge is the condenser and its coils. Refrigerant passes through the coils which dissipates heat during the cooling cycle. As dust and debris pile onto the coils the fridge becomes less efficient the fridge must work hard to cool down.
+
+Pull your fridge out and inspect coils.
+Your fridge may have an anti-tip bracket and can only be removed by pulling straight out from the wall.
+Clean dust off condenser coils and fan with a stiff brush and vacuum.
+Work carefully during this task and avoid bending or damaging the tubes.
+6
+Failing Door Seals
+Door seals are gaskets for your fridge, and as they age and fall apart, cool air escapes through the cracks in door seals.
+
+Inspect your door seals, then clean or replace if necessary.
+7
+Failed Condenser or Evaporator Fan Motor
+The condenser fan draws air over the compressor and through the condenser coils. If the fan motor isn't working normally, then the fridge won't cool properly.
+
+If the condenser fan isn't working well, you will likely have problems in the freezer compartment, too, but depending on your fridge, it may just affect the fresh food (refrigerator) compartment.
+Check the fan blade for physical obstructions
+Rotate the fan by hand. If it doesn't spin freely, replace the motor.
+If it spins freely, test the motor for continuity. Replace the condenser fan motor if the continuity test fails.
+The evaporator fan draws air over the cooling coils and circulates this air within the fridge and freezer compartments. The evaporator fan should be running as long as the compressor motor is running. If your fridge only has one evaporator fan motor it's located in the freezer compartment. When the fan fails it won't circulate the cold air to the refrigerator. In this event, the freezer may still get cold while the refrigerator stays warm.
+
+Check the fan blade for physical obstructions.
+Rotate the fan by hand. If it doesn't spin freely, replace the motor.
+If it spins freely, test the motor for continuity. Replace the evaporator fan motor if the continuity test fails.
+An unusually noisy motor should be replaced as well.
+
+Damper Failure
+The damper is a device that controls the flow of cold air from the freezer compartment to the fresh food compartment on single evaporator refrigerators. That air circulation depends on the evaporator fan working properly, so if you have already checked it in the step above; this is a good next step. If it fails in the shut position, your fresh food compartment will warm up.
+
+Many dampers are motorized and controlled by the temperature control in the fresh food compartment, or the main control board on newer refrigerators. You can check to see if your damper motor has continuity, and also appropriate resistance values (300-500Ω is a likely range).
+
+
+Thermistor Failure
+Another problem that prevents your fridge from getting cold enough is a faulty thermistor. The thermistor is a sensor that monitors the air temperature. It is connected to the control board. If the thermistor is defective, the refrigerator does not cool (or may cool continuously).
+
+Grab a multimeter and continuity test the thermistor. Place the thermistor tip into a cup of ice water made from ice, water (just enough to cover the ice) and salt. You will need to find information on the resistance value expected for your refrigerator's various thermistors at 32°F (0°C). The most likely culprit is the thermistor located in your fresh food compartment (Refrigerator compartment).
+
+Another possible cause is the defrost thermistor. This can keep the defrost cycle from running fully, allowing ice to build up, which will cause temperature problems in the refrigerator either because the evaporator in the freezer frosts up or because the fresh food compartment defrost is failing in a dual evaporator system.
+
+If the thermistors test ok go on to the next item.
+
+10
+Temperature Control Board Failure
+If the refrigerator is not cold enough, the temperature control board might be defective. The temperature control board provides the voltage to the fan motors and compressor. Usually, a sensor is more likely the problem.
+
+
+Faulty Capacitor
+If the capacitor has failed, the compressor will not be able to start and run as it should. Most newer refrigerators use a run capacitor, which stays in the circuit and improves the energy efficiency of the compressor. Some older refrigerators may have a start capacitor, which functions just at startup. These are not as common.
+
+You may be able to tell what kind you have by looking at a couple of factors. Many run capacitors are polymer-type capacitors with a small rectangular block shape. There are cylindrical run capacitors, but they are less common (some LG fridges have them). The capacitance values of run capacitors tend to be smaller on refrigerators, something between 10 and 22µF (µF stands for microfarads, also abbreviated MFD).
+
+Safely remove the capacitor and discharge with a discharge tool.
+
+On smaller capacitors, you can use a screwdriver with an insulated handle to discharge it. But be careful as capacitors increase in size.
+
+Test the capacitor with a capacitance meter; replace it if the value measured is outside the tolerance listed on the capacitor (usually +/- 5-10%).
+
+A very quick functional check for a capacitor is to set your multimeter to the continuity function with the beeper on. Connect the capacitor to the leads for a few seconds. Then, swap the leads to the opposite terminals. If the capacitor is at least storing some charge, you should get a short beep. This will not tell you if the capacitance is correct, only that the capacitor will store charge.
+
+When you replace a capacitor, get the exact type of the existing capacitor and the same capacitance value. You can safely use a capacitor with the same or higher voltage rating than the original.
+
+If everything checks out, go to the next item.
+
+12
+Faulty Overload Relay
+The overload relay is a protection device in the compressor circuit and is often combined with the start relay. You can find it plugged directly into the side of the compressor. If the fans are running and your compressor won’t start, or if you hear a clicking sound from the unit follow the troubleshooting below. You probably will find that the freezer will not be working right either. It might point to other problems, like a refrigerant leak as the compressor struggles.
+Check the overload relay for signs of overheating or arcing.
+This may be a hot module, burnt, or rattles when shaken.
+Check for continuity with a multimeter.
+Flip the unit over and test again. If there's no continuity, replace the unit.
+
+13
+Faulty Start Relay
+The start relay is a small device mounted to the side of the compressor. It provides power to the run winding, along with the start winding, for a split second at startup to help get the compressor going. If the start relay is defective, the compressor may run intermittently or not at all, and the refrigerator will not get cold enough. The start relay should be replaced if defective.
+
+Test Start Relay with a multimeter. View the video above and verify if your start relay is functioning.
+Replace relay if it fails the testing or has a burnt odor. Depending on your start relay, you may have to test the run capacitor and overload relay first and use a process of elimination. If the other two components pass continuity tests, and your compressor isn't starting, try replacing your start relay.
+
+14
+Refrigerant Sealed System Fault
+Excessive vibration and aging connections in the pressurized refrigerant loop can cause a refrigerant leak. There are a few ways you can check if this is the case.
+
+Is the compressor continually running to keep the fridge cool? A low refrigerant pressure results in cooling problems such as the freezer being too warm. If the freezer's evaporator coils are not frosting over completely this also suggests a leak or a blockage in the cooling system. This will lead to a freezer that sort of works but the refrigerator will start to warm.
+
+Inspect for oily residues on condenser coils and on or around the compressor. The refrigerant is mixed with oil which lubricates the compressor. Oil suggests a refrigerant leak.
+
+Tilting or transporting a fridge on its side can cause a blockage. The lubricating oil at the bottom of the compressor can enter the refrigerant lines and cause the compressor to burn out. A blockage in the system can cause ice build-up on the other side of the restriction in the refrigerant flow path.
+
+An appliance technician can measure the low and high side pressures of the sealed refrigerant system. The pressures will indicate if the amount of refrigerant is correct and also if there are any restrictions in the sealed system.
+
+
+Main Control Board Failure
+Finally, if the refrigerator doesn’t get cold enough, the main control board might be defective.
+
+Light Flickering
+
+Introduction
+Lights may be malfunctioning in several ways. Strobing, synchronized flashing, flickering, and intermittent lighting are different manifestations of light-related issues.
+
+The LEDs that illuminate your fridge are prone to fail, especially after your warranty expires. Your light may have burned out and isn't shining. If the lights are flickering or flashing when you open the fridge it's likely the light module or assembly has failed.
+
+Failure comes from condensation, loose connections, crimped wires, or a faulty circuit board chip. Let's investigate what went wrong.
+
+First Steps
+Reset Power to Lights
+A simple reset may correct your lighting issue. Unplug your refrigerator. If the plug is too hard to reach, switch the circuit breaker off.
+
+Pry your light module or assemble from the fridge using a spudger, pry bar, or screwdriver making careful not to scratch the walls.
+Disconnect the lights from their electrical connections, and then reconnect them.
+Wait a minute before replacing the lights and restoring power to the fridge.
+Causes
+1
+Failed Light Module or Assembly
+Light-emitting diodes (LEDs) can fail in strange ways, especially used with dimmers or manufactured in mass quantities. Fridges are prone to corrosion as well because of condensation issues.
+
+Whirlpool fridges and their brands — including select Kenmore, Maytag, Roper, Jennair, KitchenAid, and Amana — have a light assembly fail in many of their refrigerators. The wires in the fixture are often stiff or incorrectly crimped, which creates stress on the unit during installation. This can happen in older fridges when the electrical connection finally fails.
+
+With the power on, carefully fold the wires so there is only low stress on the fixture during reinstallation. If there is a cold solder joint and this worsens the issue, take a look at the circuit board for bad connections.
+Refrigerator light modules corrode with humidity and can sometimes be easily repaired with basic soldering skills. The top light assembly is wired in series with lower lights and can cause fridge-wide issues.
+
+In order to fix it without replacing the light assembly, remove the top light assembly, and then remove the circuit board from the housing.
+Look for cracked or detached surface mount (SMD) resistor contacts on the board —these are the little black rectangles identified with an "R". All it takes is one end of a resistor to corrode through and the board won't function properly.
+On the flat side of Whirlpool light assemblies, look for the resistor labeled R15. This resistor is likely burned or blown out.
+Using a utility knife, scrape off all of the burnt residue from around the affected resistors.
+Continue cleaning with isopropyl alcohol.
+If you have a soldering iron available, repair the solder connections.
+Reapply a waterproof coating over the failed resistors and circuit board.
+This coating may take the form of clear nail polish, conformal coating, silicone or RTV, or acrylic paint.
+If you need to replace resistor R15, search for an "SMD 127Ω resistor" R17 is usually 91Ω. If replacing another resistor, decode the resistor value printed on the back of the resistor or find its value in the circuit diagram. The resistor can also be skipped by creating a thermal bridge of solder.
+When these fixes don't work, you can always replace the assembly itself. This is usually significantly costlier, and the issue is likely to happen again within a year or two.
+
+Pry the old light out with a spudger, or flathead screwdriver.
+Replace the failed assembly. Use silicone caulking to waterproof the new assembly for future condensation resistance. Silicone comes in different-sized tubes, and a smaller container is likely enough for your entire fridge.
+2
+Water Dispenser Light Flashing
+LG
+The dispenser control panel lights indicate the main control board is faulty. Obtain a replacement board, then install it.
+3
+Self-Diagnostic Mode Flashing
+Your refrigerator might be equipped to enter a troubleshooting mode. This self-diagnostic is identified by certain lights flashing or staying on. View your specific device manual for more information.
+
+Samsung
+Flashing lights indicate the fridge has entered a self-diagnostic mode. These flashes occur after power outages or when the refrigerator has been restarted, and will likely stop after the mode has been completed.
+LG
+Your fridge may flash a specific number of times before pausing. This is how to alert you of a faulty part, or that a feature — like defrost — is running. When the compressor is overloaded and overheats, the lights will flash 6 times.
+
+Either air flow at the condenser is restricted from dirty coils or the fan isn't working properly. If the compressor is hot due to high ambient temperature or no airflow, it will cut off.
+
+Clean the coils and fan.
+Frigidaire
+External flashing may mean there's a power supply issue.
+
+Check the electrical outlet and circuit breaker delivering power to the fridge.
+If the fridge is not receiving enough power, it will continue to flash.
+Connect the fridge to another power source.
+4
+External Temperature Too High
+Your fridge is happiest in a certain temperature range. Make sure your fridge isn't too hot or too cold externally and internally.
+
+Samsung
+When the operating temperature of the fridge is above 38 degrees Fahrenheit (4 degrees Celsius) and the freezer is above 12 degrees Fahrenheit (0 degrees Celsius) then the lights on the panel will flash as an alert.
+
+Adjust the temperature, and close the doors to allow the refrigerator to return to proper conditions.
+You may want to take this time and check the door seal and consider replacing the seal if it is faulty. A faulty seal will lose energy and leak cold air out while letting in hot and humid air.
+Community Fixes
+Community users have additional fixes. These fixes may work or have other confounding factors that made them appear to work. Proceed with discretion.
+
+Reducing heat buildup in the circuit board may stop the flickering. Pop out the top light with the circuit board, and reinsert with a 1/4 inch gap. Cold air can get to the circuit board and prevent overheating. However, this approach may introduce more moisture to the circuit board and cause its own set of issues. Moisture is a bigger issue in humid times of the year.
+Some wires may need some wiggle-jiggling. A manufacturing wiring harness problem could be solved just by touching the wiring harness. Reseat crooked control boards. Try moving the wire harnesses and connectors around to see if the lights stop flickering.
+Removing failed resistors and creating a solder bridge has worked for some people as well. This may delay the refrigerator lights response after opening the door. Others have had success with reflowing cold solder joints with a heat gun.
+LEDs flicker when they get cold. This is caused by condensation. Disconnect the main light in the main section and heat it with a hairdryer. Add silicone over the entire board on the back (not over the capacitors) and seal all holes to the lights, then seal the board. Then heat up the light on the lens section (with the hairdryer), put the light back, and seal the light edge to the refrigerator ceiling with silicone.
+If a single LED is always delayed in lighting up, remove the fixture and examine it under a magnifying glass. If the target LED has a dark stripe through it, unsolder and solder bridge it directly to the board. Cover the board with lacquer or silicone to seal it from moisture.
+If LEDs are wired in series, not parallel, make a 4" jumper out of light gauge wire, and re-solder in parallel. POS-POS, NEG-NEG.
+Substitute a 330-ohm resistor for one LED. Or, decrease the current load of the circuit by inserting a 110-ohm resistor in series with the three LEDs.
+
+Ice Maker Not Making Ice
+
+Introduction
+You had one job - make ice. Perhaps your machine isn't ejecting ice, hums, or just isn't creating ice quickly. These fixes will help reset your ice maker in the event that your fridge still dispenses water. Let's jump into potential solutions.
+
+If you need a replacement ice maker assembly, iFixit offers several of the most common assemblies.
+
+The Basics
+As a sanity check, does your fridge display ICE OFF? If it does, toggle that setting off, and wait 12 hours for ice production to start.
+
+Safety Note: Power Down Fridge
+
+Before removing and replacing or continuity testing electrical components, power down the fridge. This will prevent damage to the components and prevent you from being electrocuted. Still, some electrical components — like capacitors — will store their charge and should not be tampered with.
+If the fridge is pulled away from the wall, or if the power switch is easily accessible, remove the plug.
+Otherwise, find the fridge’s circuit breaker in your breaker box and turn the circuit off.
+Verify your fridge has lost power by opening the doors and seeing if the fridge lights turn on.
+Safety Note: Sharp Sheet Metal
+
+When working underneath the fridge, consider wearing gloves to avoid cuts from the sharp sheet metal. The sheet metal is the thin structural metal where components mount.
+
+While wearing gloves may make certain motions more challenging, it’s worth protecting yourself.
+
+Reset Ice Maker
+Reset your ice maker first.
+Reset Power
+When refrigerators experience temporary power outages, they may enter a safe mode. The safe mode protects the fridge's internal components from electrical overloading. You'll have to reset the power to your fridge.
+
+Unplug your refrigerator. If the plug is too hard to reach, switch the circuit breaker off.
+Wait 5 minutes before returning power to the fridge.
+Once power is back, open your freezer and push the light switch 3 times to trigger a cooling cycle.
+Monitor temperature over the next 24 hours.
+If your fridge doesn't dispense water, you'll have to first pull the machine out and check the water supply to the back of the fridge.
+
+Causes
+1
+Ice Maker Switched Off
+If the ice maker isn't working, check the ice maker switch. This switch is usually located behind the ice bucket and frequently gets turned off by accident.
+
+If the switch is turned on but the ice maker still doesn't work, check the switch for continuity with a multimeter. Replace as needed.
+
+2
+Ice Is Clogging Chute
+As ice is made, it falls to a lower storage tray. In circumstances where the ice doesn't fully freeze or melts and refreezes, it can become a blockage for future ice. In this case, the ice maker will rattle and make noise while no ice is made.
+
+Check the chute where ice cubes are made and see how large the blockage might be.
+Remove the stuck ice with a chisel, hairdryer, or warm water and rag while making sure not to break the plastic bits.
+Ice may have built up in the ice molds. Remove and pour warm water through the molds so the old ice will melt and new ice can form.
+
+3
+Freezer Temperature Is Above 10 Degrees F (-12 C)
+Whenever your ice maker stops working, check the temperature of the freezer. If the freezer temperature is above 10 degrees F (-12 C) the ice maker will not work properly. It functions best when the freezer temperature is set between 0 and 5 degrees F (-18 to -15 C).
+
+If the freezer temp is too high, make sure the condenser coil is clean and the condenser fan is working to cool the condenser and compressor. These can get covered in hair in grime and can be cleaned with a condenser coil brush.
+Check the evaporator coil for frost—if too much frost builds up, the air can't circulate through the coil and you will need to check the defrost components for a failure.
+
+4
+Faulty Door Seal
+Another reason why the temperature may be unstable is due to a faulty door seal. Without a good seal, temperatures become unstable with warm air seeping into the fresh food door. When the temperature sensor detects warmer air, the controller keeps the compressor running over time to maintain the correct 37-degree temperature for fresh food. This excessive cooling causes the freezer temperature to fall well below zero, which will freeze the tip of the water tube that provides the ice maker with water.
+
+Keep in mind that for proper door suction and sealing, the doors need to be self-closing so their own weight helps maintain the seal.
+
+The leveling rollers or legs need to be adjusted to tilt the fridge back slightly. When a proper seal is made, within 24 hours the defrost cycles will thaw the water tube and begin ice production.
+If your seal is cracked or doesn't pass the dollar bill test, consider replacing.
+
+5
+Raised Control Arm
+The control arm is a metal bar connected to a directional switch. When the ice tray is full, the arm will be pushed into its vertical position.
+
+Lower the arm to resume ice production.
+
+
+Dirty Water Filter
+Your ice maker may halt ice production while the water filter is clogged and the replacement light is on. This is a safety and flavor precaution and prevents the machine from making poor-quality ice.
+
+If it's been more than 6 months since you last replaced your fridge's water filter, replace it now.
+
+7
+Faulty Door Switch
+If the refrigerator ice maker is not working, the door switch might be defective. When the freezer door is opened, the freezer door switch does two things: it turns on the light in the freezer and turns off the ice maker and dispenser. If the door switch fails, the dispenser will not turn on.
+
+You can test the switch by opening the freezer and depressing the switch, then testing the ice maker.
+Also, the switch can be checked for continuity with a multimeter. If it doesn’t have continuity, it should be replaced.
+
+8
+Low Water Pressure
+If the ice maker still doesn’t work, the water pressure in the house might be too low. The water inlet valve which supplies water to the ice maker is designed to work with a minimum of 20 psi of water pressure.
+
+Move along the line and check pressure at each point. It may help troubleshooting to start in the middle.
+Low water pressure at any point indicates a leak. Follow the pressure.
+
+9
+Faulty Water Inlet Valve
+If the temperature is correct but the ice maker won’t work, the water inlet valve might be defective. The water inlet valve is an electrically-controlled mechanical valve that opens to supply water to the dispenser and ice maker. If the water inlet valve is defective, or if it has insufficient pressure, it won’t allow water to flow through. As a result, the ice maker won’t make ice.
+
+The valve requires at least 20 psi to function properly.
+
+Make sure that the water pressure to the valve is at least 20 psi. Close the house water outlet valve, and then disconnect the water inlet hose. Hold the hose over a bucket, and open the valve.
+If the water pressure is sufficient, use a multimeter to check for continuity to the water inlet valve.
+
+A water inlet valve should read a resistance value between 500Ω- 1.5kΩ. Outside of this range suggests failure.
+If the water inlet valve has sufficient pressure and is getting power, but the ice maker won’t fill with water to make ice, replace the water inlet valve.
+
+10
+Cracked Ice Cube Tray
+Flex-tray or twist-try ice makers eject cubes by twisting of the ice tray. As this plastic tray ages, it becomes brittle and stiff, and more likely to crack. This is normally paired with ice all over your freezer compartment.
+
+Remove and replace old trays.
+
+Loose or Leaking Plumbing Connections
+Interruption in the flow of water through the water line leading to the ice maker can account for no new ice production. This can mean a closed valve, a kink or clog in the line, or a disconnection in the line. The water line may have become frozen as it moved through or near the freezer.
+
+An initial check is to see if your fridge will dispense water. If it will, then the problem is isolated to the ice maker itself.
+Inspect every valve, line, and connector for leaks. Replace and tighten as you go. Replace cracked plastic parts.
+Consider defrosting your ice maker. This will allow ice to melt in the line or fittings. The fill tube frequently becomes frozen, so a defrost cycle may help to thaw that line.
+
+12
+Faulty Ice Maker Assembly
+If the ice maker is not working it could be that the ice maker assembly itself is defective. There are several components in the control module of the ice maker that can fail, and most are not sold separately. Some ice makers have a relatively short lifespan and may not always be worth fixing.
+
+If other, simpler parts like the water inlet valve or shut-off arm have been ruled out, and the only thing left is the ice maker itself, replace the ice maker assembly.
+
+
+Ice Level Control Board
+If the ice maker is not working the ice level control board might be defective. The refrigerator is equipped with an infrared light beam to detect the level of ice in the ice bucket. As the level of ice reaches the top, the beam is interrupted and the ice maker shuts off. As ice is used up and the level of ice drops below the beam, the ice maker starts up again.
+
+If the ice level control board fails, the ice maker will stop making ice.
+Replace the control board.
+
+14
+Ice Maker Mold Thermostat
+If the ice maker is not working, the ice maker mold thermostat might be defective. Inside the control module of the ice maker is a thermostat which monitors the temperature of the ice mold (ice tray). Once the mold reaches the proper temperature, the ice maker starts a harvest cycle by ejecting the ice cubes and refilling with water. If the mold thermostat is defective, the ice maker doesn't advance.
+
+The thermostat can be checked for continuity. Replace it as needed. The freezer temperature should be between 0-5 degrees for optimum performance.
+
+15
+Software Bugs
+Your machine may have stored error codes preventing further ice.
+
+If you cleared clogged ice, it may be worth switching your machine on and off. If it's possible to reset the ice maker settings on a control panel, perform the reset.
+If your ice maker isn't responding to these attempts, confirm secure electrical connections to the ice maker, control panel, and outlet.
+
+Not Cooling
+
+Introduction
+This page varies from a similar problem freezer not freezing because this is the opposite set of symptoms — the freezer is freezing, and the refrigerator isn't cooling. Proceed with these fixes if you feel you're in the right spot.
+
+First Steps
+Regular Maintenance
+It's important to perform regular fridge maintenance before trying these fixes. Your appliance should last for at least 10-15 years before needing replacement, so keep it running well with these tips.
+Safety Note: Power Down Fridge
+
+Before removing and replacing or continuity testing electrical components, power down the fridge. This will prevent damage to the components and prevent you from being electrocuted. Still, some electrical components — like capacitors — will store their charge and should not be tampered with.
+
+If the fridge is pulled away from the wall, or if the power switch is easily accessible, remove the plug.
+Otherwise, find the fridge’s circuit breaker in your breaker box and turn the circuit off.
+Verify your fridge has lost power by opening the doors and seeing if the fridge lights turn on.
+Safety Note: Sharp Sheet Metal
+
+When working underneath the fridge, consider wearing gloves to avoid cuts from the sharp sheet metal. The sheet metal is the thin structural metal where components mount. While wearing gloves may make work more challenging, it’s worth protecting yourself.
+
+Causes
+
+1
+No Power
+Your fridge will not work if its power has gone out. Make sure the interior lights or exterior control lights are lit. Perhaps the fridge is running but lights are flickering or burned out, which indicates power.
+
+If you seemingly have no power, check the electrical breaker. Reset the breaker in the event of a trip. Find the GFCI outlet and reset it as well.
+Still no power? Run an extension to another outlet and test again.
+If another outlet works, then there's an issue with your house's electrical. Consider calling an electrician.
+Still no power in another outlet? Your fridge has an electrical issue. Call an appliance technician.
+
+
+Extreme External Temperatures
+Refrigerators perform best when around 70 degrees Fahrenheit (21 degrees Celsius) and stored inside a home. Fluctuations from this temperature affect the cooling capacity and create fluctuations in temperature.
+
+When in an unheated garage where the temperature drops below 36 degrees Fahrenheit (2 degrees Celsius), the refrigerator may shut down and stop cooling. This can lead to food thawing and warming inside the insulated fridge.
+
+Additionally, a fridge located in a warm room, under the sun, or near hot appliances like the dishwasher, range, and oven, can experience difficulties cooling effectively.
+
+Separate or insulate your fridge from heat sources.
+Use fans and promote airflow to cool rooms.
+
+
+Incorrectly Loaded or Overloaded Fridge
+The evaporator fan blows air cold around the freezer. While the freezer is more efficient when it is appropriately loaded with food, too much food or incorrectly placed food will block the vents and prevent proper temperature regulation. The refrigerator vents allow for airflow between the fridge and freezer compartments. Blocking these vents may result in many issues.
+
+Locate your evaporator fan and move frozen items further away.
+Unblock the vents. A rule of thumb for frost prevention is to stock enough food to fill the freezer while keeping an inch of space between the food and the walls.
+
+
+Incorrect Thermostat Setting
+View the knob or dial that sets the device temperature. Verify it is set on cold and hasn't been bumped or shifted positions. Your fridge should be set below 40 degrees Fahrenheit (4 degrees Celsius) and above 35 degrees Fahrenheit (2 degrees Celsius). Use a thermometer if you don't have a digital thermostat display.
+
+5
+Failing Door Seals
+Door seals are gaskets for your fridge, and as they age and fall apart, cool air escapes through the cracks in door seals.
+
+Inspect your door seals, then clean or replace if necessary.
+
+6
+Dirty Condenser Coils
+At the backside and bottom of your fridge are the condenser and its coils. The refrigerant passes through the coils which dissipates heat during the cooling cycle. As dust and debris pile onto the coils, the fridge becomes less efficient the fridge must work hard to cool down.
+
+Pull your fridge out and inspect the coils.
+Your fridge may have an anti-tip bracket and can only be removed by pulling straight out from the wall.
+Clean dust off condenser coils and fan with a stiff brush and vacuum.
+Work carefully during this task and avoid bending or damaging the tubes.
+7
+Out of Level Fridge
+A fridge out of level may refuse to cooperate and cool effectively.
+
+Start by adjusting the front feet. Use a bubble level and correct any side-to-side wonkiness in the fridge.
+Tilt the fridge back slightly. This will allow doors to close on their own, increase efficiency, and prevent ice maker issues.
+
+8
+Failed Condenser or Evaporator Fan Motor
+The condenser fan draws air over the compressor and through the condenser coils. If the fan motor isn't working normally, then the fridge won't cool properly.
+
+Check the fan blade for physical obstructions
+Rotate the fan by hand. If it doesn't spin freely, replace the motor.
+If it spins freely, test the motor for continuity. Replace the condenser fan motor if the continuity test fails.
+The evaporator fan draws air over the cooling coils and circulates this air within the fridge and freezer compartments. The evaporator fan should be running as long as the compressor motor is running. If your fridge only has one evaporator fan motor it's located in the freezer compartment. When the fan fails it won't circulate the cold air to the refrigerator. In this event, the freezer may still get cold while the refrigerator stays warm.
+
+Check the fan blade for physical obstructions.
+Note: The fan may not be running if it's iced up due to a
+freezer building ice guide
+Rotate the fan by hand. If it doesn't spin freely, replace the motor.
+If it spins freely, test the motor for continuity. Replace the evaporator fan motor if the continuity test fails.
+An unusually noisy motor should be replaced as well.
+
+Thermistor Failure (Faulty Defrost Temperature Sensor)
+Another problem that prevents your fridge from getting cold enough is a faulty thermistor. The thermistor is a sensor that monitors the air temperature. It is connected to the control board. If the thermistor is defective, the refrigerator does not cool (or may cool continuously).
+
+Grab a multimeter and continuity test the thermistor. You can measure the thermistor if it is 46 degrees Fahrenheit (7 degrees Celcius) or colder. Place the thermistor tip into a cup of ice water and cool if you're above the target temperature.
+If the value isn't between 10—15kΩ, replace your temperature sensor.
+
+
+Temperature Control Board Failure
+If the refrigerator is not cold enough, the temperature control board might be defective. The temperature control board provides the voltage to the fan motors and compressor. These boards are often misdiagnosed. Check all other components to be certain this is the cause of the problem.
+
+11
+Faulty Start Capacitor
+Sometimes if the refrigerator isn't cold enough, the compressor might be having difficulty starting up. The start capacitor serves as a battery to give the compressor a boost of power during startup. If the start capacitor is burned out —and smells burnt — the compressor might not be able to start and run as often as it should.
+
+Safely remove the capacitor and discharge with a discharge tool.
+On smaller capacitors, you can use a screwdriver to discharge. But be careful as capacitors increase in size.
+Test the start capacitor first with a capacitance meter; they don't fail often. If it's faulty, replace it.
+
+12
+Faulty Overload Relay
+The overload relay is a protection device in the compressor circuit and is often combined with the start relay. You can find it plugged directly into the side of the compressor. If the fans are running and your compressor won’t start, or if you hear a clicking sound from the unit follow the troubleshooting below.
+Check the overload relay for signs of overheating or arcing.
+This may be a hot module, burnt, or rattles when shaken.
+Check for continuity with a multimeter.
+Flip the unit over and test again. If there's no continuity, replace the unit.
+
+13
+Faulty Start Relay
+The start relay is a small device mounted to the side of the compressor. It provides power to the run winding, along with the start winding, for a split second at startup to help get the compressor going. If the start relay is defective, the compressor may run intermittently or not at all, and the refrigerator will not get cold enough. The start relay should be replaced if defective.
+
+Test Start Relay with a multimeter. View the video above and verify if your start relay is functioning.
+Replace the relay if it fails the testing or has a burnt odor. Depending on your start relay, you may have to test the start capacitor and overload relay first and use a process of elimination. If the other two components pass continuity tests, and your compressor isn't starting, try replacing your start relay.
+
+14
+Faulty Compressor
+The compressor is the workhorse of your fridge. By pressurizing the refrigerant, the evaporator is able to create cold air. If the compressor is very noisy when you start it up, it may have been damaged in transit, or you could just have a faulty compressor.
+
+If the overload relay, start relay, and start capacitor pass continuity testing, then you may have a defective compressor.
+
+Test the compressor for continuity. Resistance values vary based on the compressor, so view this video. Values outside of the range or a short to ground will mean replacing the compressor, which is a costly repair. If your fridge is more than a few years old you're better off replacing the fridge instead of just the compressor.
+
+15
+Refrigerant Leak
+If there is a refrigerant leak, the fridge won't be able to maintain a proper temperature. Your compressor is likely running non-stop.
+
+Contact a service technician to refill or replace your coolant or compressor. This may result in replacing the entire fridge.
+16
+Main Control Board Failure
+Finally, if the refrigerator won’t get cold enough, the main control board might be defective. This is not common. Check the defrost system, cooling fans, and cooling controls first.
+
+Freezer Ice Building Up
+
+Introduction
+If there is a buildup of frost, ice, snow, and frozen water in all its forms on the back wall, you're on the right page. If you are more specifically talking about an ice maker that won't stop making ice, follow the fixes on the ice maker problem page.
+
+The Basics
+Occasionally, you will need to defrost your freezer. If you're needing to defrost more than once a year, then follow the fixes below.
+
+Caution
+Before removing and replacing or continuity testing electrical components, power down the fridge. This will prevent damage to the components and prevent you from being electrocuted.
+
+If the fridge is pulled away from the wall, remove the plug.
+Otherwise, find the fridge’s circuit breaker in your breaker box and turn the circuit off.
+Check that the lights are off in in the fridge when you open the door
+When working around the evaporator, consider wearing gloves to avoid cuts from the sharp sheet metal. The fins are very thin in many cases and can give very bad cuts.
+
+Causes
+1
+Hot or Wet Contents
+Ice buildup happens when warm and humid air contacts cold evaporator coils in the freezer. This moisture is frozen and quickly forms into a wall of ice. By ensuring food is at room temperature before being placed into freezer containers you will avoid releasing warm air in the freezer.
+
+2
+Incorrectly Loaded or Overloaded Fridge
+The evaporator fan blows air cold around the freezer. And while the freezer is more efficient when it is appropriately loaded with food. Too much food or incorrectly placed food will block the vents and prevent proper temperature regulation. The refrigerator vents allow for airflow between the fridge and freezer compartments. Blocking these vents may result in many issues.
+
+Locate your evaporator fan and move frozen items further away.
+Unblock the vents. A rule of thumb for frost prevention is to stock enough food to fill the freezer while keeping an inch of space between the food and the walls.
+3
+Door Left Open
+When the freezer door is opened, warm and humid air will enter and cause ice to form. This is inevitable, though it can be minimized by reducing the time spent searching for food. You may experience this issue more during humid summers than dry winters.
+
+4
+Ice Dispenser Chute Won’t Close
+If your fridge door has a built-in ice dispenser, inspect the chute door for a stuck ice cube or piece. If the chute door is open, warm air can slowly seep into the freezer compartment.
+
+Remove any blockages.
+5
+Failing Door Seals
+Door seals are gaskets for your fridge, and as they age and fall apart, cool air escapes through the cracks in door seals.
+
+Inspect your door seals, and replace if necessary.
+
+6
+Defrost System Malfunction
+If the evaporator cover in your freezer is covered in ice crystals, or otherwise frozen over, there's an issue with your defrost system.
+
+Defrost Type
+Frost-free appliances regulate temperature to prevent ice build-up. Automatic and adaptive defrost systems prevent and remove ice build-up by circulating heat as needed; automatic systems typically run on a timer, while adaptive systems use sensors to determine when to circulate the heat.
+
+Initial Troubleshooting
+The most modern freezers have an auto-defrost system. This defrost system has four main parts: a defrost heater, a bi-metal thermostat, an electronic control board, and a thermistor. Let's begin troubleshooting the defrost heater system.
+
+Test to see if the defrost heater works. Put your freezer into forced defrost mode. On some models this mode is entered by pushing the door sensor 5 times in 2 seconds. The controller will beep and the defrost mode will start. This mode can be exited by unplugging the fridge.
+
+If this procedure doesn't work, check the tech sheet located under or behind your fridge for your specific procedures.
+Check to see if the heater heats up.
+If it heats up, jump to the thermistor section.
+If it doesn't heat up, begin troubleshooting the system starting with the defrost heater.
+
+7
+Defrost Thermal Fuse
+Like a fuse blowing from an overload, your thermal fuse may blow when your defrost system overheats. One sign that your fuse may have blown is your evaporator freezing over.
+
+Continuity test your fuse and replace it if the reading is more than 1Ω
+8
+Faulty Defrost Heater
+The defrost heater melts frost off the evaporator fins. If the defrost heater fails, the frost stays put, and the entire evaporator eventually becomes ice.
+
+Locate the defrost heater. If you notice any bumps or cracks, replace it immediately.
+Continuity test the heater. A resistance value outside 50-120Ω will need to be replaced with a new unit.
+
+9
+Faulty Defrost Timer
+The defrost timer initiates 30-minute heating cycles every 8-10 hours of fridge run time. If this unit fails, your fridge will be stuck in either the heating or cooling cycle. It's time to test the defrost timer.
+
+In units with an adaptive defrost control board, you'll have to enable the defrost cycle manually.
+For some models turn the thermostat off for 15 seconds, then on for 5 seconds. Repeat this two more times, then turn the thermostat off.
+The defrost cycle should be turned on. Test the temperature with a thermometer to see if your fridge is heating up.
+With a manual timer, test between terminals 1 and 4 for continuity.
+Continuity here means that the cooling cycle is operating.
+Rotate the manual dial until hearing a click. Now test between pins 1 and 2 for continuity. This means that the heating cycle is working, and there should be no continuity between pins 1 and 4.
+If continuity tests fail or the fridge doesn't enter defrost mode, replace the timer with a new one.
+
+10
+Thermistor Failure
+Another problem that prevents your fridge from getting cold enough is a faulty thermistor. The thermistor is a sensor that monitors temperature. It is connected to the control board. If a thermistor is defective, the refrigerator may not cool (or may cool continuously). This is not likely if the compressor is running but the unit is not cooling.
+
+There may be up to four thermistors on your fridge:
+
+The fresh food compartment thermistor
+The fresh food defrost thermistor
+The freezer compartment thermistor
+The freezer defrost thermistor
+The compartment thermistors sense the air temperature in the compartment they are placed in. The defrost thermistors sense the evaporator temperature during a defrost cycle and prevent the defrost heater from overheating the evaporator. Since many refrigerators have evaporators in both the freezer and fresh food sections, you can end up with four (or even five if the unit has an ambient air thermistor)
+
+Grab a multimeter and continuity test the thermistor. Place the thermistor tip into a cup of ice water made from ice, water (just enough to cover the ice), and salt. You will need to find information on the resistance value expected for your refrigerator's various thermistors at 32°F (0°C).
+
+Another possible cause is the defrost thermistor. This can keep the defrost cycle from running fully, allowing ice to build up, which will cause temperature problems in the refrigerator either because the evaporator in the freezer frosts up or because the fresh food compartment defrost is failing in a dual evaporator system.
+
+If the thermistors test ok go on to the next item.
+
+Temperature Control Thermostat Failure
+If the refrigerator still does not get cold enough, the temperature control thermostat (also called a bi-metal thermostat) might be faulty. The thermostat allows power to flow through to the compressor, evaporator fan, and condenser fan. If the cooling system fans and compressor are running, but the refrigerator or freezer is not cooling correctly, check for an airflow or defrost system problem.
+
+Continuity test the thermostat.
+Make sure it's cold from the fridge or sitting in ice water.
+Replace if its resistance value is outside of 0-1Ω.
+
+11
+Temperature Control Board Failure
+If the refrigerator is not cold enough, the temperature control board might be defective. The temperature control board provides the voltage to the fan motors and compressor. The electronic control board starts the defrost cycle and regulates how often they are triggered. If the control fails, your fridge will not be able to defrost automatically. These boards are often misdiagnosed. Check all other components to be certain this is the cause of the problem.
+
+12
+Faulty Evaporator Cover Assembly
+In some dual evaporator style fridges, the plastic cover that covers the evaporator coils can have issues sealing. If all other components test positive in continuity and have acceptable resistance values, try replacing this part.
+
+3
+Main Control Board Failure
+Finally, if the refrigerator won’t get cold enough, the main control board might be defective. This is not common. Check the defrost system, cooling fans, and cooling controls first.
+
+Samsung
+Samsung Fridge Self-Diagnostic Function — View the next page in the service manual for the error code list and meanings. There are diagnostic steps for measuring the voltage and resistance of circuits.
+
+Making Knocking Noise
+
+The Basics
+Refrigerators are kind of like a library; they're usually pretty quiet these days. An occasional whirr, thump, or hum is about all. So, noises can be alarming.
+
+You may want to take a look at the component diagrams on our How a Refrigerator Works page. They will help you understand where all of the major components are so that you can more easily locate them and better understand what we are talking about.
+
+Normal Knocking
+Let's start with some normal knocking-type sounds. Knocking noises are a lot less common for a refrigerator than humming, but there are normal processes that cause them.
+
+Ice cubes falling into the ice bucket will sound like a knocking noise.
+
+The compressor starts and stops with perhaps a single knock.
+
+If you have a dual evaporator system, you might hear the three-way valve cycling as it diverts refrigerant from the freezer evaporator (the cold thing in the freezer) to the fresh food compartment evaporator (which keeps the fresh food compartment cold).
+
+Sometimes, the water dispenser can make a single knock when it starts or stops.
+
+Some device or accessory may have been inadvertently turned on, like an ice maker that you don't use and may not even have a water supply. It's making a sound that is normal but abnormal to you.
+
+The Additional Information section (link will open in a new tab) below contains a long video from LG that goes into their refrigerator sound library. You might want to use it for confirmation. Samsung has a video below as well.
+
+When does it Knock?
+When you hear the knocking sound, try to notice anything else that may be going on at the same time.
+
+Is there new ice in the ice bucket? The Ice maker just produced ice. (Normal)
+Can you hear water trickling from the defrost drain? The defrost cycle might have just ended, and the compressor is working harder. (normal)
+Did you just dispense water? The inlet valve may be banging, or there may be a water hammer.
+Did you just shake the fridge? Sometimes, the compressor will knock a bit when that happens if it is running. (normal)
+These are just some examples of operations that might help you figure out what part has a problem.
+Where Is the Knock Coming From?
+The location of the knock can give you important clues.
+
+Sounds from down low in the rear of the machine are likely condenser fan or compressor-related.
+
+Sounds from the freezer area may be related to the evaporator fan or ice maker.
+
+Knocking from inside the door where the ice and water dispenser is located can be from the dispenser or related to the ice maker. The in-door ice maker uses a tilt and twist tray, and the drive mechanism for this can make knocking noises, especially when going bad.
+
+Some freezer ice makers will make considerable noise when jammed with ice as the drive is designed to slip and may make loud thumps when it does. Here's a video of a craft-type ice maker knocking.
+
+Sounds from the rear of the unit near the center could be damper-related or from a bottom freezer ice maker.
+
+You may want to start with some of the suggested items above in the list below.
+
+Causes
+
+1
+Out of Level Fridge
+A fridge out of level might also make strange noises. Level your fridge.
+
+Start by adjusting the front feet. Use a bubble level and make sure your fridge is level side-to-side.
+Tilt the fridge back slightly. This will allow doors to close on their own.
+2
+Ice Maker
+Ice makers are normally kind of noisy, but knocking or thumping is usually a sign of a problem.
+
+Turn your ice maker off, and then see if the noise disappears.
+The same applies even if you don't ever use your ice maker. Check if it was accidentally turned on. It will make a knocking sound as it tries to cycle.
+Run a test cycle on your ice maker to see if you hear the sounds.
+A jammed or iced-up Ice maker will be noisy, so check it thoroughly for stuck ice.
+If it checks ok, go to the next item.
+
+3
+Evaporator Fan
+While not as prone to making knocking sounds, the evaporator fan blades may be hitting ice buildup. Your defrost system may be failing or out of adjustment. Open the freezer (usually) and see if you hear knocking from the back area of the freezer.
+
+Clear away the ice if present and check for any other obstructions. Ensure the freezer's air vents are clear of food and stored items for good air circulation.
+
+If the evaporator fan is running well, go on.
+
+4
+Condenser Fan
+Check this, especially if you hear noise from the rear of the fridge down low.
+
+The condenser fan might make a knocking if a part has come loose and is interfering with the blades (like an evaporator/condensate drain tube).
+
+You might also have something that worked its way under the fridge and is now in the blades. Think of small cat toys as an example.
+
+Or items that an industrious toddler has pushed under the fridge.
+
+If ok, go on.
+
+5
+Water Hammer
+This isn't necessarily from the fridge proper, but it can be noisy, and it may be from piping in the wall immediately behind the fridge.
+
+It could be related to the cycling of the ice makers (usually, the flow is too slow, but it could happen) or water dispensing. A quick shutting solenoid valve controlling these things can make it happen.
+
+You might want to see if there are other places in the home that shutting a valve quickly causes this. (personal experience of a knock sounding through the whole home when a washing machine would finish filling or was periodically spraying water in a rinse cycle). The pipes behind the fridge could be making a sound in response.
+
+No water hammer signs. Go to the next item.
+
+6
+Damper
+Kind of unlikely because the damper motor is so small and low-powered; a stuck or jammed cold air damper between the freezer and the fresh food (refrigerator) compartment could make a knocking sound. Probably not very loud, maybe a few knocks or thumps in a row. It can be normal too if it isn't very loud.
+
+No damper sounds, go to the next item.
+
+7
+Compressor
+The potentially bad one. Sometimes, a compressor will make a knocking sound trying to start if it has been suddenly stopped mid-cycle, like by a power failure or a circuit breaker tripping. Often, this will go away, and the unit will start, given time to try again.
+
+Keep in mind that if the fridge is moved while running, the compressor may bang against its housing. This should go away within no more than 60-90 seconds.
+
+If the knocking is frequent and lasts for more than an hour or so at the beginning of a cooling cycle, you should have your unit evaluated by a trusted professional. They can better determine if it is a sign of failure or not.
+
+Additional Information
+Very thorough video by LG dealing with refrigerator noises. Long but detailed with good recordings. 13 minutes in or so is where the abnormal noises start.
+
+Shorter, not as thorough video from LG. Probably a newer version. Doesn't let you repeat sound samples easily.
+
+Door Not Closing
+
+The Basics
+Items inside the fridge are a primary cause of the door not closing. Sometimes, we think everything should fit, but there may be things that keep the door from closing. Make sure you check first!
+
+One way of figuring this out is to remove everything from the door and see if the door closes properly.
+You can then add items back in small groups and see if the problem comes back. Then you can see what might cause it.
+Did you flip the direction of the door swing?
+
+Make sure you flip the door stopper part on the door to the other side, or it will keep the door from closing.
+Take a look at the gasket on the freezer and fresh food doors. When you flip the door swing, they will tend to hold the door open (from one side being compressed and the other being stretched previously). Warm up the gasket very carefully with a hair dryer and reshape it so it sticks out evenly all around the perimeter of the door.
+Do you have a door-in-door fridge? Make sure you don't press the latch button on the small door when closing it. It will cause it not to close. You can press it several times to get it to reset, then close the door.
+
+For freezer drawers, one major issue may be that the drawer basket is reversed.
+
+Check this first thing if the drawer won't stay shut. The basket is marked to tell you which part should be to the front.
+An easy check is to see that the sloped part of the basket faces the sloped part of the freezer compartment.`
+If this isn't the case, then let's go forward! Some of these items may apply to your Freezer door or drawer, so make sure to check them too.
+
+Causes
+
+1
+The Refrigerator Is Out of Level
+This is a common issue, especially with fridges that are out of level side to side. Some LG fridge models are adjusted entirely by leveling the fridge legs. Make sure the refrigerator is supported by the feet, not the wheels.
+
+You can use a small level on the top of the fridge to check side-to-side and front-to-back leveling. A magnetic one is great. Adjust the legs so the fridge is level side-to-side and front-to-back.
+
+If you want to, you can set the fridge with a slight tilt toward the rear. LG recommends this as it eases door closing. A slight tilt is sufficient, as too much can cause icemaker leaks. If the leveling is good, and the problem is still there, go on to the next cause.
+
+
+The Door Gaskets Are Loose or Damaged
+If part of the door gasket comes loose from its mounting slot, it can then act like a prop for the door to keep it from closing completely. You will then have major issues with temperature and condensation in the refrigerator. A damaged or torn gasket can also act in the same way.
+
+Inspect your door gasket closely, and pull on it gently to see if it is coming loose. If so, it is best to replace it, as the repeated movement will wear the gasket, and the problem will worsen.
+Also, check for anything lodged on the face of the gasket, like food bits, cracks, or kinks.
+Look for low spots where the gasket has been pushed in, as well as high spots where it sticks out. As mentioned, these can act as props and keep the door from closing completely.
+
+
+The Magnetic Door Gasket Is Faulty
+The door gasket has a magnet embedded in the edge that can weaken over time. You may find that closing one door (with even a little force) causes the other door to pop open, often unnoticed. This is especially a problem with fridges that have air passages that connect the freezer and Fresh Food (refrigerator) compartments.
+
+If you experience this, replace all the gaskets. If one is weakened, the other will likely follow.
+If this isn't a problem, go on to the next cause.
+
+4
+The Door Is Out of Adjustment
+The door of your fridge may need to be leveled, and you should check to see if it is out of alignment with the other door (if there is one). Your owner's manual will give some information about door adjustments, and usually, there is a small wrench included (often in the bag with the manual) to do this.
+
+Freezer Drawers use an unusual tilting motion to free one edge of the door seal first when opening. If the tilt doesn't reset when the drawer is closed, the drawer won't close fully. You may need to adjust this or clean the drawer tracks.
+
+The mullion (the part that pops out between the doors on French Door models can cause interference between the doors.
+
+The small cam pin at the top of the mullion can get broken off or jammed if the doors are not properly adjusted and level with each other. This pin often follows a track in both doors and guides the mullion into place when the door is shut.
+
+If the doors line up well, go to the next cause.
+
+5
+Worn or Broken Closing Cams
+Your door may have closing cams mounted at the lower door hinge. These provide a closing push to the door when it swings toward the fridge and can wear out over time. Then the door will often stop short of closing fully.
+
+To replace them, on some models you must remove the door by removing the top hinge plate.
+Empty the door shelves and then tape the door shut at the top so it doesn't fall. You should have a helper to lift the door off and help you to reinstall it.
+Be prepared to disconnect and reconnect wiring and possibly water connections to the door, especially if it has a dispenser in it.
+Some doors have an internal closing spring mounted inside the door itself. This can fail and not allow the door to close.
+
+If the closing cams are ok go to the next cause. Skip it if you don't have a French door model.
+
+6
+Broken Mullion Spring
+If the mullion spring breaks, you will have to manually fold the mullion against the left-hand door on a French door model, or the door will not be able to close properly because the pin on the mullion will jam against the other door.
+
+Here's a helpful post about this problem. If this doesn't apply, go on to the next item.
+
+7
+Hinge Problems
+The bearing sleeves on the door or hinge can wear out over time with heavy use and heavily loaded doors. They are usually made of plastic for smooth, lubricant-free operation, but they can wear out.
+
+You may have loose hinges. They don't often come loose unless they have been loosened to change the swing of a door.
+
+You can observe them as you open and close the door and see if they shift.
+Since they also have pins that hold them in place, just make sure the fasteners are tight.
+You may have bent hinges, especially if your refrigerator was moved and perhaps hit something. The door on a conventional top freezer model is probably the most likely to suffer from this bending as the door is fairly long, and someone inadvertently hanging on it or something dropping on the edge of it could bend the hinge or the door itself. The metal of the hinge is substantial, as are the fasteners, so this doesn't often happen.
+
+The grease on the lower cams may have worn away, and may not be able to support the door or its swinging. Below is a photo of the lower hinge and its o-ring (grommet) which has worn away and has played.
+
+Open the fridge door and remove the hinge covers.
+Place a bubble level on the door and center the bubble in the level.
+Tighten the top hinge screws to secure the door.
+Open and close the door to verify the correct sealing.
+Place objects back in the door to see if the door is still sagging.
+If the door still sags, consider securing the door slightly above level. This way, when the door sags after food is added, it will sink into the correct position. Remember to keep weight in the door.
+On the bottom of some fridge door hinges you may find instructions on raising or lowering door hinges. This normally likes like rotating a nut on the lower door rest. The images below will give you an idea of what the nut may look like.
+
+8
+Door Seals Iced
+In freezers where ice buildup occurs, chunks of ice can grow on the door seals.
+
+Break the ice with a butter knife, and test that the door closes.
+This is a good time to defrost the freezer.
+9
+Faulty Door
+If all else fails, and your fridge will not stay closed, you have two final options. Replace the door, or add an external fridge lock.
+
+Leaking Water
+
+The Basics
+The first thing to do is try and figure out where the water is coming from. There are three basic leak sources: the defrost system, the ice maker, and the water dispensing system. Leaks in the freezer will always result in sheets of ice or an ice bucket with a large amount of solid ice in the bottom.
+
+Power cycle your refrigerator to see if you can clear any control board transients.
+Before you do anything else, check any water containers in the refrigerator for pinhole leaks. These can be very frustrating and can be mistaken for other kinds of leaks.
+Your next move should be to turn off the water supply to the fridge.
+If you don't have an ice maker or water dispenser, then the source for leaking water is either a container or the defrost drain. Go to Plugged Defrost Drain to start.
+If you do have a water supply to the fridge, turn it off and see if the leak stops. If it does, you know that the problem has to do with either the ice maker (likely) or the water dispensing system.
+Go on to Ice Maker Leaking to get started.
+
+Causes
+1
+Plugged Defrost Drain
+This is the first place to check when a refrigerator is leaking. Generally, the leak will show up inside the freezer and fresh food compartments. You may find ice building up in the bottom of your freezer.
+
+In top-mount freezer models, water will frequently drip from the vents at the top of the fresh food compartment. So, the upper shelves will get wet, and then the lower shelves. The defrost drain in these models is long, runs behind the back wall of the fresh food compartment, and is more prone to freezing because it is in a cooler environment.
+
+Bottom freezer models will also ice as well, but the tube is short and near the condenser, which keeps the tube warm. They may be more prone to plugs of debris at the bottom of the tube. This may be because the water doesn't come from as high up as a top freezer model, which helps push clogs through.
+
+A turkey baster is very handy for getting hot water right onto the spot you need to melt ice. It can also remove standing water.
+
+You can try setting up a forced defrost, but it may be simpler to just empty the fridge and do a manual defrost.
+
+You will need to remove the evaporator cover to check the drain tube. If your refrigerator has dual evaporators, you will want to check both evaporator drains.
+At the same time as you check the drain tube, you will want to remove any ice buildup on the defrost coils. This is a sign of either a failing defrost system or perhaps the door was left open, possibly only a small amount for a long time.
+Use a steamer to remove ice on the evaporator coils. Do not use a heat gun, and avoid a hairdryer, as you can inadvertently warp plastic components unless you use great care. Further, a steamer is faster. If you don't have one, use large bowls of hot water placed in the bottom of the freezer. Have sponges or towels ready to soak up the water.
+If the drain has frozen, you may want to consider taking a piece of wire and hanging it off the defrost heater and into the drain tube. Some refrigerators have a small piece of aluminum that hangs down into the tube a short distance to prevent freeze-up. For Samsung refrigerators, see the guide below
+If the defrost drain looks fine as far as ice goes, pour hot water down the drain to flush it. If the hot water overflows. You may have a debris plug.
+
+You will need to open the rear machinery cover and check the drain tube for clogs.
+You can cut the restraining cable tie and remove the tube to check for a clog. You might want to use a piece of solid wire on long tubes that can't be removed with the tip bent over on itself to keep from puncturing the tube.
+Here's a video showing icing taking place on the fresh food evaporator in a dual evaporator unit. Note the care removing the Ice. Wood pieces are probably safer than pliers to remove ice.
+
+Samsung Refrigerator
+Follow this guide to replace the drain evaporator clip to facilitate better heating
+
+If the drain checks out, move on to the next item.
+
+2
+Cracked or Warped Defrost Water Tray
+You may notice a puddle on the floor that seems to come from or extend under the refrigerator. Your defrost water tray under the fridge may be cracked or warped and leaking when the defrost cycle runs.
+
+Remove the bottom grille on your fridge.
+Pull out the tray and inspect it for cracks. You might want to fill it with water and set it down to see if it leaks.
+No leaks; go on to the next item.
+
+3
+Ice Maker Leaking
+A number of things can cause a leaking ice maker. Generally, ice maker problems result in ice buildup in the freezer or ice bucket.
+
+Some in-door ice makers may leak, and the leak will run down the inside of the door and end up on the floor. Water collecting in the fresh food compartment near the bottom of the door with the ice maker in it is a sign of this.
+
+Move from item to item below to check for possible leak sources.
+
+Overfilling
+Your ice maker may be overfilling. This may be a setting issue, or the fill valve is struggling to close. Low water pressure and debris in the valve can also cause this.
+
+Fill Tube Problems
+If the water doesn't flow into the ice mold when filling, the only outcome is a leak.
+
+Misaligned Fill Tube
+Samsung has this problem frequently, especially if the ice maker has been moved. The fill tube is long and has to be precisely aimed. This is uncommon for LG models, as their fill tubes are so short. You should observe the fill cycle if possible. You may have to use magnets and tape or tape door switches down so that the ice maker will operate. If the doors are sensed open, the ice maker will not cycle. If it looks good, go to the next item.
+
+Frozen Fill Tube
+This happens occasionally, and the two main issues are a bad heater (some models do not have this) or low pressure. Low pressure causes the fill valve not to shut completely (water pressure helps to hold them shut), and they leak. The leaking water freezes in the tube and either blocks it or deflects the flow, and you get a leak.
+
+You need a minimum of 20PSI at the fill valve.
+Look for self-piercing valves that are installed by clamping onto a water supply line, and the valve has a barb that pierces the line. (notorious for causing pressure loss).
+Look for a kinked supply line to the fridge (especially copper tubing), which will lower pressure.
+Replace the water filter, as an older filter can contribute to pressure loss.
+Check the water inlet valves to make sure they are opening fully.
+You may want to detach the outlet tube from the valve and compare the flow to the inlet side.
+Shut off the water when you disconnect the inlet side, or you will have a huge mess. Then, turn it back on with the inlet tube in a bucket and check the flow.
+Go on to the next item.
+Mineral Buildup on Outlet
+If you have hard water, a mineral buildup can cause the water to be deflected when filling and leak into the freezer. There is a video linked below.
+
+Cracked Ice Mold
+Twist-tray-type ice makers can have issues with cracked trays as they age and get brittle. The twisting action can crack them, so they leak when filled.
+
+Observe the unit in operation using a test button usually found on the side of the unit, and check for leaks.
+
+Iced Up Ice Maker
+If ice becomes stuck in the ice maker, it will cause the water from filling it to run over and down into the ice bucket. You can try cleaning everything up on models with a craft ice maker (hollow cubes), but you may need to replace the ice maker. Here's a video!
+
+If you don't find any problems with the ice maker, move on to the next item.
+
+4
+Water Dispensing System Leaking
+When the dispensing system leaks, it frequently forms a puddle on the floor. Leak sources include the filter cartridge seal, the spout, cracked valve bodies, fittings, and damaged tubing.
+
+The filter cartridge seal on units with in-door filters can leak.
+
+Install a new cartridge if you suspect a leak.
+If it doesn't go away, then replacing the cartridge seal unit is in order.
+The spout can drip, and this is directly related to a failing inlet valve. These are electrically operated but can leak if the water pressure is low. Some are mounted in the lower back side of the unit, in the machinery compartment. Others are in a compartment inside the door where the dispenser is located. Follow the bullet points in Frozen Fill Tube, above.
+
+Faulty Solenoid Valve
+The solenoid water inlet valves can also crack and leak or can wear out so that they don't open fully. Then the valve won't close. A constant dripping is a sign of a bad valve; replace it.
+
+Faulty Supply Tubing
+
+Another source of leaks is the supply tubing. You may have leakage from the fittings on the tubing. The door hinges where the tubing passes through can also be a source of leaks. The tubing may rub over time and develop a leak. Inspect all of the tubing that you can reach, both fittings and tubing. Replace any defective portions.
+
+There is a small possibility that the cold water reservoir in the door (if your model has one) has cracked. Inspect it carefully when you examine the tubing.
+
+If everything seems in order, monitor the fridge for several days.
+
+5
+Faulty Control Board
+The main control board may be failing. If all else has checked out, consider replacing the main control board.
+Freezer Not Freezing
+
+First Steps
+Regular Maintenance
+It's important to perform regular fridge maintenance before trying these fixes. Your appliance should last for at least 10-15 years before needing replacement, so keep it running well with these refrigerator maintenance tips.
+
+Safety Note: Power Down the Fridge
+
+Before removing and replacing or continuity testing electrical components, power down the fridge. This will prevent damage to the components and prevent you from being electrocuted. Still, some electrical components — like capacitors — will store their charge and should not be tampered with.
+
+If the fridge is pulled away from the wall, or if the power switch is easily accessible, remove the plug.
+Otherwise, find the fridge’s circuit breaker in your breaker box and turn the circuit off.
+Verify your fridge has lost power by opening the doors and seeing if the fridge lights turn on.
+
+Safety Note: Sharp Sheet Metal
+
+When working underneath the fridge, consider wearing gloves to avoid cuts from the sharp sheet metal. The sheet metal is the thin structural metal where components mount. While wearing gloves may make work more challenging, it’s worth protecting yourself.
+
+Reset Power
+When refrigerators experience temporary power outages, they may enter a safe mode. The safe mode protects the fridge's internal components from electrical overloading. You'll have to reset the power to your fridge.
+
+Unplug your refrigerator. If the plug is too hard to reach, switch the circuit breaker off.
+Wait 5 minutes before returning power to the fridge.
+Once power is back, open your freezer and push the light switch 3 times to trigger a cooling cycle.
+Monitor temperature over the next 24 hours.
+Incorrectly Loaded or Overloaded Fridge
+The evaporator fan blows cold air around the freezer. Too much food or incorrectly placed food will block the vents and prevent proper temperature regulation. The refrigerator vents allow for airflow between the fridge and freezer compartments. The following tips may help your freezer maintain a safe temperature:
+
+Locate your evaporator fan and move frozen items further away.
+Unblock the vents. A rule of thumb for frost prevention is to stock enough food to fill the freezer while keeping an inch of space between the food and the walls.
+2
+Incorrect Thermostat Setting
+View the knob or dial that sets the device temperature. Verify it is set to cold and hasn't been bumped or shifted positions. Your freezer should be set at zero degrees Fahrenheit (-18 degrees Celsius). Use a thermometer if you don't have a digital thermostat display.
+
+3
+Excessive Frost Buildup
+A buildup of interior frost and ice can affect your unit's efficiency. If it's been a year or more since you last defrosted the freezer, perform a forced defrost or manual defrost.
+
+Unplug or power down your unit
+Unload the freezer and carefully remove the ice.
+Lay towels in the bottom of the machine, and then place bowls of hot water or a hairdryer/heat gun — carefully — in a position to melt the ice.
+Completely dry the freezer before powering back on.
+If you have an auto-defrost unit, the accumulation of thick ice suggests some part of the defrost cycle has failed.
+
+4
+Failing Door Seals
+Door seals are gaskets for your fridge, and as they age and fall apart, cool air escapes through the cracks in door seals.
+
+Inspect your door seals, then clean or replace if necessary.
+5
+Dirty Condenser Coils
+At the backside and bottom of your fridge are the condenser and its coils. The refrigerant passes through the coils which dissipate heat during the cooling cycle. As dust and debris pile onto the coils, the fridge becomes less efficient and must work hard to cool down.
+
+Pull your fridge out and inspect the coils.
+Your fridge may have an anti-tip bracket and can only be removed by pulling straight out from the wall.
+Clean dust off condenser coils and fan with a stiff brush and vacuum.
+Work carefully during this task and avoid bending or damaging the tubes.
+6
+Failed Condenser or Evaporator Fan Motor
+The condenser fan draws air over the compressor and through the condenser coils. If the fan motor isn't working normally, then the fridge won't cool properly. It's normally located at the bottom of the fridge and blows air onto the condenser coils.
+
+Check the fan blade for physical obstructions
+Rotate the fan by hand. If it doesn't spin freely, replace the motor.
+If it spins freely, test the motor for continuity. Replace the condenser fan motor if the continuity test fails.
+The evaporator fan draws air over the cooling coils and circulates this air within the fridge and freezer compartments. The evaporator fan should be running as long as the compressor motor is running. If your fridge only has one evaporator fan motor, it's located in the freezer compartment. When the fan fails, it won't circulate the cold air to the refrigerator. In this event, the freezer may still get cold while the refrigerator stays warm.
+
+Check the fan blade for physical obstructions.
+Note: The fan may not be running if it's iced or frozen. Defrost the freezer, and see if the fan spins freely.
+Rotate the fan by hand. If it doesn't spin freely, replace the motor.
+If it spins freely, test the motor for continuity. Replace the evaporator fan motor if the continuity test fails.
+An unusually noisy motor should be replaced as well.
+Newer freezers may use brushless fans which are not easily taken apart or tested.
+
+In very rare cases, the motor for the fan can end up spinning backwards. Yes, an A/C fan. The solution is to replace the motor.
+
+7
+Temperature Control Thermostat Failure
+If the refrigerator still does not get cold enough, the temperature control thermostat (also called a bi-metal thermostat) might be faulty. The thermostat allows power to flow through to the compressor, evaporator fan, and condenser fan. If the cooling system fans and compressor are running, but the refrigerator or freezer is not cooling correctly, check for an airflow or defrost system problem.
+
+Continuity test the thermostat.
+Make sure it's cold from the fridge or sitting in ice water.
+Replace if its resistance value is outside of 0-1Ω.
+
+8
+Faulty Thermistor (Defrost Temperature Sensor)
+Another problem that prevents your fridge from getting cold enough is a faulty thermistor. The thermistor is a sensor that monitors the air temperature. It is connected to the control board. If the thermistor is defective, the refrigerator does not cool (or may cool continuously).
+
+Grab a multimeter and continuity test the thermistor. You can measure the thermistor if it is 46 degrees Fahrenheit (7 degrees Celsius) or colder. Place the thermistor tip into a cup of ice water and cool if you're above the target temperature.
+If the value isn't between 10—15kΩ, replace your temperature sensor.
+
+9
+Faulty Start Capacitor
+Sometimes if the refrigerator isn't cold enough, the compressor might be having difficulty starting up. The start capacitor serves as a battery to give the compressor a boost of power during startup. If the start capacitor is burned out —and smells burnt — the compressor might not be able to start and run as often as it should.
+
+Safely remove the capacitor and discharge with a discharge tool.
+On smaller capacitors, you can use a screwdriver to discharge. But be careful as capacitors increase in size.
+Test the start capacitor first with a capacitance meter; they don't fail often. If it's faulty, replace it.
+
+10
+Faulty Overload Relay
+The overload relay is a protection device in the compressor circuit and is often combined with the start relay. You can find it plugged directly into the side of the compressor. If the fans are running and your compressor won’t start, or if you hear a clicking sound from the unit follow the troubleshooting below.
+
+Check the overload relay for signs of overheating or arcing.
+This may be a hot module, burnt, or rattles when shaken.
+Check for continuity with a multimeter.
+Flip the unit over and test again. If there's no continuity, replace the unit.
+
+11
+Faulty Start Relay
+The start relay is a small device mounted to the side of the compressor. It provides power to the run winding, along with the start winding, for a split second at startup to help get the compressor going. If the start relay is defective, the compressor may run intermittently or not at all, and the refrigerator will not get cold enough. The start relay should be replaced if defective.
+
+Test Start Relay with a multimeter. View the video above and verify if your start relay is functioning.
+Replace the relay if it fails the testing or has a burnt odor. Depending on your start relay, you may have to test the start capacitor and overload relay first and use a process of elimination. If the other two components pass continuity tests, and your compressor isn't starting, try replacing your start relay.
+
+12
+Faulty Compressor
+The compressor — also called the condenser — is the workhorse of your fridge. By pressurizing the refrigerant, the evaporator is able to create cold air. If the compressor is very noisy when you start it up, it may have been damaged in transit, or you could just have a faulty compressor.
+
+If the overload relay, start relay, and start capacitor pass continuity testing, then you may have a defective compressor.
+
+Test the compressor for continuity by following the video above.
+Resistance values vary based on the compressor.
+Values outside of the range or a short to ground will mean replacing the compressor, which is a costly repair.
+If your fridge is more than a few years old, you may be better off replacing the fridge instead of the compressor.
+13
+Leaking Coolant System
+Excessive vibration and aging connections in the pressurized refrigerant loop can cause an environmentally harmful release of refrigerant. There are a few ways you can check if this is the case.
+
+Is the compressor continually running to keep the fridge cool? A low refrigerant pressure results in cooling problems such as the freezer being too warm. If the freezer's coils are not frosting over completely this also suggests a leak or a blockage in the cooling system.
+
+Inspect for oily residues on condenser coils and on or around the compressor. The refrigerant is mixed with oil which lubricates the compressor. Oil suggests that there's a refrigerant leak.
+A blockage can be caused by tilting or transporting a fridge on its side. The lubricating oil at the bottom of the compressor can enter the refrigerant lines and cause the compressor to burn out. A blockage in the system can cause ice build-up on the other side of the restriction in the refrigerant flow path.
+
+An appliance technician can measure the low and high side pressures of the sealed refrigerant system. The pressures will indicate if the amount of refrigerant is correct and also if there are any restrictions in the sealed system.
+
+In either case, replacing the compressor is an expensive fix, not DIY, and may be worth replacing the fridge entirely. Try every other fix first. Good luck.
+
+14
+Main Control Board Failure
+Finally, if the refrigerator won’t get cold enough, the main control board might be defective. This is not common. Check the defrost system, cooling fans, and cooling controls first.
+
+If all other systems seem fine, replace the main control board.
+
+Tripping GFCI
+
+Introduction
+If your GFCI trips, don’t worry — it’s just doing its job. Let's find the source of the trip.
+
+The Basics
+Reset your GFCI. If the reset button doesn't click, the breaker could have tripped. GFCI devices are not intended to provide overcurrent protection; that's the circuit breaker's job. If the breaker isn't tripped, your GFCI unit could be defective.
+Unplug any other devices that might be sharing the circuit with your fridge.
+
+Watch to see if you can detect anything that you do that causes the GFCI to trip.
+
+If at all possible, try to have your fridge be the only device fed by that circuit. Best of all is a dedicated circuit with only the refrigerator receptacle/outlet on it.
+
+Causes
+
+1
+Faulty GFCI Outlet
+
+They fail, so a relatively cheap fix may be replacing the GFCI unit. While this is "throwing parts at the problem," the difficulty of testing, the relatively low cost, and the fairly low effort make this a worthwhile approach, especially with older GFCI outlets (7+ years).
+
+2
+Appliance Leakage Current
+Faulty Power Cord
+The power cord can become damaged, especially the insulation, and can cause issues with leakage. Unplug the refrigerator. Check for breaks or cracks in the insulation. Animals may gnaw cords, too, so inspect the whole length. Especially frustrating is an internal connection between the neutral and ground.
+
+Since the Neutral and ground are ultimately tied to each other back at the service panel, the ground wire functions as an alternate path for the return current to take. Only a little bit less current in the neutral is needed to trip the GFCI.
+
+You can substitute another device, like a lamp, to see if the problem is the GFCI. If the lamp causes a problem, the GFCI is likely the culprit.
+
+You can substitute another device, like a lamp, to see if the problem is the GFCI. If the lamp causes a problem, the GFCI is likely the culprit.
+A couple of tests:
+Use a multimeter to test the neutral and ground prongs of the cord for any kind of connection to each other. Anything other than an open circuit means a problem, either with the appliance or the cord.
+
+Disconnect the cord from the appliance and connect the meter to the neutral and ground terminals with the continuity function (beeper) turned on while you flex the cord. Any beeps tell you it's time for a new cord.
+If there are no issues with the cord, go to the next item
+
+Leakage Currents in the Appliance
+You can also have ground faults in other components, such as compressors, icemaker mold heaters, or defrost heaters which will still work but will trip the GFCI. That's what it is supposed to do, This will most likely be the compressor, but it may be the defrost heater or any other component. Check components for continuity to ground. You don't want any!
+
+Defrost heaters can suffer from intermittent ground faults because as the ice melts, moisture can form, causing a ground fault.
+
+ice makers are a common source of this problem.
+
+Moisture or dust in connectors and on circuit boards provides a leakage path that may be hard to trace with a meter. Look for dirt or moisture on the control board or other boards or components that will have line voltage present when operating, like power supplies. Clean them well (you may want to use high percentage Isopropyl Alcohol, over 90%) and make sure they are dry.
+
+Damaged Appliance Wiring
+Damaged wires on appliances, especially at door hinges on refrigerators, can cause an inadvertent ground. You may note a connection between moving a part and the GFCI tripping.
+
+Improperly Connected Appliance Wiring
+Sometimes, connectors inside the appliance can be exposed to moisture, and if they aren't water resistant, they can cause a ground fault (and may corrode). You can make sure your connectors are all dry, and any crimp-type connectors should have silicone grease applied to the open end. While silicone sealant (RTV) might seem a better choice for water resistance, silicone, when curing, often releases vapors that can be corrosive to the connection. It can often shrink over time. The grease protects everything.
+
+3
+Unnecessary GFCI Outlet
+If the outlet is located more than 6 feet from the edge of the top rim of a sink, it may not need to be a GFCI outlet if it isn't intended to serve countertop appliances (Fridge outlet qualifies), but...
+
+2017 National Electrical Code Art. 210.8(A)(6) indicates that the outlets not intended to serve countertop areas don't need GFCI protection.
+2017 National Electrical Code Art. 210.8(A)(7) takes some freedom back because outlets near sinks (any sink) within 1.8m (6 feet) of the edge of the top rim of the sink must be so protected.
+So, if your fridge outlet is within that distance from a sink edge, by the strictest interpretation, it needs to be protected.
+If not, you can omit that protection. So even under-cabinet receptacles need this. It may be worth moving a receptacle (aka outlet), even one that is behind a refrigerator, to omit protection.
+2017 National Electrical Code Art. 210.8(A)(2) requires GFCI protection for ALL garage outlets, so the second (old) fridge will have to deal with GFCI protection in garage outlets in newer homes.
+
+To sum up, the NEC believes that newer appliance manufacturing standards allow lower leakage currents, so nuisance tripping is likely not to be a problem. So we see this protection more and more. You may be in a hard place with an older appliance in a newer home.
+
+Let's keep looking and see what we can check or change.
+
+4
+Leaky Loads
+Make sure that the refrigerator outlet or receptacle isn't sharing the circuit with another item, like an extension cord or decorative outdoor lights. The cord may be damaged, and the lights can have enough leakage current to trip the GFCI.
+
+This is why having a dedicated refrigerator circuit can be a benefit. The inaccessible location means that it will rarely, if ever, be used for another load. But a circuit with more receptacles can be.
+
+Make sure your fridge isn't using a power strip; there are lots of possible leakage paths in one.
+
+5
+Overloaded Outlet
+It may not be the appliance alone but a combination of loads drawing too much current that is causing the trip. The GFCI is not tripping; as mentioned, it doesn't provide overcurrent protection.
+
+The tripped device will be the circuit breaker at the panel. You MAY have GFCI breakers like the one shown here, (they usually have a little TEST button on them along with the operating handle), but what is described isn't a GFCI-based trip; it's an overload trip.
+
+An electric heater sharing a circuit with a fridge can easily cause this. The heater isn't usually running when the fridge is, but once in a while, it is, and when the fridge starts, it trips the circuit. Even powering up a large computer power supply can cause this when the refrigerator is already running.
+
+6
+Problem Appliance and GFCI Combo
+You may be at the point where you need to either dispose of the appliance or remove GFCI protection for the outlet. You should consult an electrician to see if there are solutions that allow you to keep your appliance without disabling the GFCI protection that is mandated.
+
+Here is a video that demonstrates how to remove GFCI protection from an outlet downstream of a GFCI outlet.
+
+Faulty Power Cord
+One common source of trouble with fridges is the power cord.
+
+Unplug the cord and give it a thorough inspection.
+Damage to the cord looks like worn-out insulation, kinks, or bite marks. If you notice any of these problems, replace your current power cord with a brand-new one.
+Next, look at the power prongs.
+If they are bent or rusted, replace the cord. If they seem fine, plug the appliance into the outlet and turn it on.
+Plug in another device, like a lamp or clock, to test the outlet.
+
+Sounds and Possible Causes
+
+Normal Sounds or Noises
+Certain sounds are characteristic of a refrigerator and do not imply that anything is wrong. Listen to these sounds and decide whether they are common.
+
+Boiling and Gurgling
+This is the sound of refrigerant flowing from the bottom of your appliance to the evaporator. Expect this sound with each compressor cycle.
+
+Sizzling and Hissing and Popping
+This is water dripping onto the defrost heater in the freezer. In fridges with defrost systems, expect this sound every 10-12 hours. If your appliance doesn't have a defrost cycle, you'll want to manually defrost your freezer.
+
+After defrosting, you may hear a popping sound.
+
+Clunking
+This is ice cubes falling into the ice cube tray. When the ice maker is making ice you can expect ice every 1-1.5 hours.
+
+Thumping and Water Running
+This can also be the ice maker, the evaporator moving refrigerant, the evaporator fan, and the water inlet valve filling the ice cube tray with water.
+
+Snapping and Clicking
+This is the electronic control or automatic defrost control kicking on and off.
+
+Vibrating and Humming
+This is the compressor turning on and is normal up to a certain volume. In order to maintain its internal temperature, your refrigerator's compressor will run on and off all of the time. When the compressor is normally running this will sound like a humming for 15-30 minutes followed by silence for 15-30 minutes, repeated over 24 hours a day. This ratio is called a duty cycle.
+
+The compressor will run more frequently when the thermostat is set colder or when the fridge or freezer door is opened. If your compressor is running constantly or for the entirety of a 24-hour period, your compressor may be faulty.
+
+Buzzing
+This is characteristic of the opening water inlet valve to fill the ice maker. This is a similar sound to the dispensing of water from the front of the machine.
+
+Dripping
+This sound is defrosted water dripping into the drain pan after the defrost cycle.
+
+Rushing and Blowing and Whistling Air
+Forced air from the evaporator fan or condenser fan during cooling cycles is another very common noise.
+
+Potential Problem Noises
+At this point, you've hopefully noticed that your appliance is actually a music box! After understanding the typical operating sounds, you'll know better when a sound doesn't seem right.
+
+Scraping or Whirring from Freezer
+Certain whirring could be coming from the evaporator fan or ice maker.
+
+Open the freezer compartment, and make sure the evaporator fan at the back of the compartment isn't blocked. Unblock the fan if it's surrounded by food, and see if the noise goes away.
+If the scraping sound continues, inspect your fan. Ice buildup near the blades can contribute to this sound. The fridge may be at a lower temperature from a faulty fan motor.
+
+Replace your fan if it's excessively noisy.
+If the fan is not the issue and sounds more like a creaking, inspect the ice maker. If the freezer door was left open, the ice cubes in the tray may have melted, and are unable to eject. The jammed ice maker motor is creating noise. Follow the defrost guide to free the stuck ice.
+Rattling Inside the Fridge
+Check for blocked air vents at the back of the fridge and objects out of place. Glass not properly situated on shelves has a tendency to vibrate.
+
+Clicking Under Fridge
+A faulty defrost timer may produce a ticking similar to a clock since that's what it is. Clicking could also come from a starting relay, though this is a normal sound.
+
+Whirring Under Fridge
+Like the evaporator, when the condenser fan is dirty, it can also cause the refrigerator to make an unusual humming or whirring sound.
+
+If the condenser fan blades are damaged, they can usually be pulled off and replaced relatively cheaply. Check the grommet as well and replace it if defective.
+
+If the fan blade is not defective, the condenser fan motor may be causing the humming noise. With time, the bearings inside the condenser fan motor can wear and tear, causing loud refrigerator noise.
+Knocking or Groaning Under the Fridge
+A dirty compressor often causes loud humming. This is different from the popcorn-popping sound that the compressor makes on startup or shutoff. A failing compressor may make a single loud knocking sound as it begins to pump refrigerant, sometimes repeating the noise when it shuts off.
+
+Knocking or Tapping from Ice Maker
+There are a few causes of ice maker sounds. Let's consider the frequency of the sound. Ice maker sounds are sometimes fixed by defrosting and resetting the ice maker.
+
+If the sound is constant, then the ice maker is likely frozen and the ice is jammed.
+
+Inspect the ice tray. If cubes are melted and clumped to the tray, defrost the ice maker. When cubes are unable to eject, the timer will click continuously.
+If the sound is periodic and timed with dispensing ice, it's likely the auger motor is frozen. In this case, the knocking may also be the gears inside the motor. It's only a matter of time before the system fails.
+
+You can extend the life of the motor and gears by performing periodic defrosts
+
+If you can remove the auger motor, let it defrost completely before disassembly.
+Rattling Under Fridge
+If you notice a distinct rattling coming from the bottom of your refrigerator, inspect for a loose drain pan. The drain pan catches water and could have vibrated loose.
+
+Ice Maker Won't Stop Making Ice
+
+Introduction
+Both stand-alone fridges and fridge freezers experience issues dispensing ice. Let's figure out what's wrong by following the troubleshooting guide below. Be careful moving ice blockages before thawing the ice — plastic parts are brittle and easily broken when cold.
+
+Consider resetting your ice maker first.
+
+Causes
+
+1
+Arm Not Moving or Stuck in Down Position
+When the ice maker is on and the arm is down, the machine is receiving the signal to create ice. As ice empties from the tray and fills the bin, it eventually pushes the arm up and signals the end of ice production. Verify the arm is installed properly by moving the arm up and down while listening for a click. When there isn't an audible click from the module, remove and then realign the arm before testing again.
+
+Other objects or ice buildup may prevent the free movement of the arm. Clear the blockage and then push the arm up to turn the ice maker off.
+
+2
+Ice Bin Incorrectly Positioned
+When an ice bin is sitting off its rails or cockeyed, ejected ice may miss the bucket and appear as overflowing ice. Position the bin correctly.
+
+3
+Broken Shut-Off Activator Switch
+The activator switch is located inside the modular control unit of the ice maker. There is a hole in the unit where the metal wire arm nests. When the arm is up ice production stops.
+
+The plastic switch may become brittle with temperature and age, and eventually crack or may simply fail. If the arm doesn't click as you move between its two positions, you'll need to replace the module or the entire ice maker assembly.
+
+4
+Too Much Water
+Each ice-making cycle triggers the release of water to fill the trays. This usually lasts for 8 seconds per tray and then shuts off. The water inlet valve influences these cycles. At the back of the ice maker assembly is the fill tube. If the fill tube is frozen or continues to drip, the water inlet valve is to blame. Locate and check the valve for continuity with a multimeter. A resistance value outside 500-1500Ω confirms a faulty valve and should be replaced.
+
+Mismatched valve replacement can cause incomplete fills. If your ice maker does not fill completely, find the water fill adjustment screw in the ice maker assembly. To adjust, turn the screw clockwise up to one turn and compensate for a non-standard flow rate. Do not over adjust this screw. Note: changing this setting doesn't make water flow into the ice maker.
+
+
+Faulty Ice Bin Thermistor
+Your thermistor is a temperature-dependent sensor which controls when the next cycle will run. This may have failed and isn't timing cycles correctly. Test continuity with a multimeter and replace the thermistor if the resistance is outside 2-220KΩ.
+
+
+Faulty Ice Maker Assembly
+If the ice maker is not working it could be that the ice maker assembly itself is defective. There are several components in the control module of the ice maker that can fail, and most are not sold separately. Some ice makers have a relatively short lifespan and may not always be worth fixing.
+
+If other, simpler parts like the water inlet valve or shut-off arm have been ruled out, and the only thing left is the ice maker itself, replace the ice maker assembly.
+
+Freezer Not Freezing Ice Cream
+
+The Basics
+You may want to take a look at the component diagrams on our How a Refrigerator Works page, which will help you understand where all of the major components are so that you can more easily locate them.
+
+It's also important to perform regular fridge maintenance. Keep it running well with these tips.
+
+Before removing and replacing or continuity testing electrical components, power down the fridge. This will prevent damage to the components and prevent you from being electrocuted.
+
+If the fridge is pulled away from the wall, remove the plug.
+Otherwise, find the fridge’s circuit breaker in your breaker box and turn the circuit off.
+Check that the lights are off in in the fridge when you open the door
+Incorrectly Loaded or Overloaded Fridge
+The evaporator fan blows cold air around the freezer. Too much food or incorrectly placed food will block the vents and prevent proper temperature regulation. The refrigerator vents allow for airflow between the fridge and freezer compartments. The following tips may help your freezer maintain a safe temperature:
+Locate your evaporator fan and move frozen items further away.
+Unblock the vents. A rule of thumb for frost prevention is to stock enough food to fill the freezer while keeping an inch of space between the food and the walls.
+Incorrect Thermostat Setting
+If your refrigerator has a knob or dial that sets the temperature, check it out. Verify it is set on cold and hasn't been bumped or shifted positions. Use a thermometer if you don't have a digital thermostat display. The freezer should be around 0°F
+
+Reset Power
+You should try to reset the power to your fridge. Make sure it has power at the outlet; if the light inside the fresh food area doesn't come on when the door is opened, this suggests a power problem.
+
+Unplug your refrigerator. If the plug is too hard to reach, switch the circuit breaker off.
+Wait 5 minutes before returning power to the fridge.
+This will reset your fridge but some modes need to be manually disabled. (see the next step)
+Monitor temperature over the next 24 hours.
+Causes
+
+1
+Failing Door Seals
+Door seals are gaskets for your fridge, and as they age and fall apart, cool air escapes through the cracks in door seals. Especially check the freezer seals.
+
+Inspect your door seals, then clean or replace if necessary.
+2
+Door Blocked
+Overcrowded shelves can prevent doors from closing properly. If you hear objects moving or resettling each time the doors are open, this is likely the issue. Make sure that bottles in the door or bulky objects aren't in the way.
+
+In freezers where ice buildup occurs, chunks of ice can grow on the door seals.
+
+Break the ice with a butter knife, and test that the door closes.
+This is a good time to defrost the freezer.
+3
+Ice Buildup
+A buildup of ice on the evaporator will cause uneven temperatures. In a single evaporator system, the freezer may still be cold, but the fresh food compartment may start to warm up. The fact that ice cream isn't staying frozen tells you that there is a problem with freezer temperature. If you have a dual evaporator refrigerator, with one in the freezer and one in the fresh food compartment, go to the evaporator in the freezer compartment. The fresh food (refrigerator) evaporator controls that portion, so you don't need to check that unit.
+
+To check this, you will need to remove the evaporator cover in the rear of your freezer. If it doesn't come off easily, don't force it. You can try to run a Forced Defrost Cycle, but it might be easier to just manually defrost the unit.
+
+Use a steamer to remove ice on the evaporator coils. Do not use a heat gun, and avoid a hairdryer, as you can inadvertently warp plastic components unless you use great care. Further, a steamer is faster.
+
+If you don't have one, use large bowls of hot water placed in the bottom of the freezer. along with towels.
+
+In any event, make sure your drain tube is not plugged. This can be a cause of the buildup.
+Samsung Refrigerator
+Follow this guide to replace the drain evaporator clip to facilitate better heating.
+
+If there is no ice buildup, go to the next step.
+4
+Dirty Condenser Coils
+At the backside and bottom of your fridge are the condenser and its coils. The refrigerant passes through the coils which dissipates heat during the cooling cycle. As dust and debris pile onto the coils, the fridge becomes less efficient and the compressor must work harder to cool down. In some cases, the compressor may be running constantly in an attempt to cool the fridge.
+
+Pull your fridge out and inspect the coils.
+Your fridge may have an anti-tip bracket and can only be removed by pulling straight out from the wall.
+Clean dust off condenser coils and fan with a stiff brush and vacuum.
+Work carefully during this task and avoid bending or damaging the tubes.
+Failed Condenser or Evaporator Fan Motor
+The condenser fan draws air over the compressor and through the condenser coils. If the fan motor isn't working normally, then the fridge won't cool properly. It's normally located at the bottom of the fridge and blows air onto the condenser coils.
+Check the fan blade for physical obstructions
+Rotate the fan by hand. If it doesn't spin freely, replace the motor.
+If it spins freely, test the motor for continuity. Replace the condenser fan motor if the continuity test fails.
+The evaporator fan draws air over the cooling coils and circulates this air within the fridge and freezer compartments. The evaporator fan should be running as long as the compressor motor is running. If your fridge only has one evaporator fan motor, it's located in the freezer compartment. When the fan fails it won't circulate the cold air to the refrigerator. In this event, the freezer may still get cold while the refrigerator stays warm. Likely, you will encounter an ice buildup as well.
+
+Check the fan blade for physical obstructions.
+Note: The fan may not be running if it's iced up due to a
+freezer building ice guide
+Rotate the fan by hand. If it doesn't spin freely, replace the motor.
+If it spins freely, test the motor for continuity. Replace the evaporator fan motor if the continuity test fails.
+An unusually noisy motor should be replaced as well.
+6
+Compressor Faults
+The fact that the freezer is working, but poorly can point to some compressor problems that may be in the early stages. These are less likely than the items mentioned above
+
+Start Relay Failure
+The start relay is a small device mounted to the side of the compressor. It provides power to the run winding, along with the start winding, for a split second at startup to help get the compressor going. If the start relay is defective, the compressor may run intermittently or not at all, and the refrigerator will not get cold enough. The start relay should be replaced if defective.
+
+Test Start Relay. View this video and verify if your start relay is functioning.
+Replace the relay if it fails the testing. If it passes, move on to testing the compressor.
+Faulty Run Capacitor
+If the run capacitor has failed, the compressor might not be able to start and run as it should.
+
+Test the run capacitor first with a capacitance meter; replace it if it's faulty.
+
+Safely remove the capacitor and discharge with a discharge tool.
+
+You can discharge smaller capacitors with a screwdriver with an insulated handle, but be careful as they increase in size.
+
+Faulty Overload Relay
+The overload relay is a protection device in the compressor circuit and is often combined with the start relay. It is plugged directly into the side of the compressor. If the fans are running and your compressor won’t start, or if you hear a clicking sound from the unit, follow the troubleshooting below.
+
+Check the overload relay for signs of overheating or arcing.
+This may be a hot module, burnt, or rattles when shaken.
+Check for continuity with a multimeter.
+Flip the unit over and test again. If there's no continuity, replace the unit.
+
+Faulty Compressor
+The compressor is your fridge's workhorse. By pressurizing the refrigerant, the compressor ultimately enables the evaporator to chill air. If the compressor is very noisy when you start it up, that's a bad sign, but give it 90 seconds or so to stabilize and get quieter.
+
+If it isn't running at all (unlikely if the freezer is still somewhat cold)
+
+Test the compressor for continuity. Resistance values vary based on the compressor, so view this video. Values outside of the range or a short to ground will mean replacing the compressor which is a costly repair. If your fridge is more than a few years old you're better off replacing the fridge instead of just the compressor.
+Ice Maker Leaking
+
+Introduction
+When ice makers leak, water ends up everywhere except the neat cubes you're expecting. Let's step through troubleshooting your device.
+
+Causes
+1
+Fill Valve or Ice Fill Cup Misaligned
+The water supply enters the rear of the ice maker through the fill valve and releases water through a tube into the cup that funnels water into the ice mold. If the fill valve or fill tube and fill cup appear misaligned, water is going to spill out and miss the ice cube mold. Realign and verify alignment by initiating the water-filling process. In some cases, your cup may need replacing.
+
+Clogged Condensation or Defrost Drain
+The condensation drain allows excess water in the freezer to exit. Your machine may run a defrost cycle which will create more water in your system. If the drain freezes, this water will freeze in your system.
+
+Open the freezer and verify the defrost drain isn't blocked by items.
+Move objects in the freezer to allow for more airflow, and wait a few days to see if the issue is resolved.
+Check the drain for blockages from crumbs or ice. Remove the plastic cover over the drain hole.
+Use air to blow the lines clear, if possible.
+Melt any built-up ice with a hairdryer on low, or use a turkey baster and funnel for flushing warm water down the defrost drain.
+3
+Ice Maker Overfilling
+The ice maker will typically fill with water for about 8 seconds per tray. Try resetting the ice maker and watch if this is the case. In some cases you can adjust the level.
+
+If the water inlet valve was recently replaced, verify it is the correct part.
+Take the cover off of the modular ice maker control unit and locate the fill adjustment screw. Turn the screw no more than one full turn and run another ice harvest cycle.
+4
+Cracked Ice Cube Tray
+If the ice cube tray is broken, or unable to eject the ice cubes, then the tray will overflow and lead to leaking water.
+
+Inspect and replace broken ice cube trays or ice maker assemblies.
+5
+Faulty Water Inlet Valve
+Your water supply line joins the water inlet valve before being dosed into the ice cube trays. If the water inlet valve is stuck in an open position, even just barely, it will continuously fill. It is time to test the valve.
+
+This is also an appropriate time to check supply line water pressure. The valve needs at least 20 psi so that it'll close properly after opening.
+
+Pull your fridge away from the wall. Turn your supply water off.
+Throw a towel down, and then disconnect the water inlet valve.
+Put the supply hose in a bucket or nearby sink, and open the supply valve. Water should come out with a decent pressure — we're talking 20+ psi.
+Now, use a multimeter and test the water inlet valve for continuity.
+Resistance should read between 500-1.5KΩ.
+
+6
+Crooked Alignment or Out of Level
+If water doesn't find the condensation drain, then it will either freeze or drain in undesirable locations. Check the level of your machine and adjust the feet and shim if necessary.
+
+7
+Old Water Filter
+A filter that hasn't been changed in 6 or more months may be causing machine faults.
+
+Replace the filter and run another cycle.
+If water is leaking from the water filter housing, verify the filter is inserted entirely. Next check that the hoses are inserted entirely and aren't cracking.
+
+8
+Loose Or Leaking Plumbing Connections
+Interruption in the flow of water through the water line leading to the ice maker can account for leaking water. This usually means disconnection of lines or failing connections. Inspect the valves, water lines, and connectors for leaks. Replace and tighten as you go.
+
+Ice Maker Not Dispensing Ice
+
+Introduction
+Both stand-alone and fridge-freezers experience issues dispensing ice. Let's figure out what's wrong by following the troubleshooting guide below. Be careful moving ice blockages before thawing the ice — plastic parts are brittle and easily broken when cold.
+
+Consider resetting your ice maker first.
+
+Causes
+1
+Door Not Sealing
+Most devices will refuse to dispense ice (or water) if the door isn't completely closed. Check that the doors can close correctly and aren't ajar. There may be an object preventing the closure, an issue with the seal, or faulty door sensor.
+
+2
+Display Locked
+If the display has become locked — accidentally or intentionally — it will not dispense ice. Press and hold the lock key for three seconds to unlock. Verify the child lock is not enabled either.
+
+3
+Dispenser Pressed Too Long
+Continual usage of the ice maker may result in an automatic shut-off to prevent the motor from overheating (just throw some ice on it!). If you think this might have been the case, reset the device by releasing the dispenser paddle and allowing a few minutes of rest.
+
+4
+Ice Clumps in Bin, Dispenser, or Raker
+When ice cubes are exposed to heat which allows them to move out of the tray, or due to a door not closing, the ice melts into a continually larger mass — an iceberg. Clearing your system from these ice blockages will likely remedy your dispensing issues.
+
+Check the chute where ice cubes are made and see how large the blockage might be.
+Remove the stuck ice with a chisel, steamer (as a hairdryer or heat gun may melt the plastic), or warm water and rag while making sure not to break the plastic bits. Ice may have built up in the ice molds.
+Remove and pour warm water through the molds so the old ice will melt and new ice can form.
+
+
+5
+Motor Failure
+Compact ice makers frequently experience motor failure. This motor can be the auger motor, or the ice maker's internal motor.
+
+Disconnect the motor from power and test for continuity.
+A value between 400-600Ω is acceptable. Even though your measured resistance value may be appropriate, the gears inside may be jammed.
+Danger: Wire the motor leads to a spare 115 AC (or regional) power cord. Mark a reference line on the gears and gearbox before plugging in power. Return after 10 minutes to see if the marks have moved. If this test or the resistance test fails, replace the motor.
+
+6
+Dirty Contact Switch
+If your ice maker is making ice but won't trigger automatic harvest cycles then it's likely your points have too much carbon buildup. Each time your machine dispenses ice a spark jumps across the switch. After hundreds of sparks, the contacts are properly charred. To diagnose this issue, initiate a manual ice harvesting cycle.
+
+Remove the plastic cover of the ice maker control module. This should expose a white or metal timing gear labeled with "DO NOT TURN MANUALLY". Use a jumper wire — an insulated 12 gauge copper wire that's stripped at the ends — and jump points 'T' and 'H' on the front of the unit. If the ice maker is working, it will respond to the jumper wire, turning the timer wheel. Leave the jumper in for 5-10 seconds until a click is heard. The manual harvest cycle has been initiated.
+
+If the ice falls down from the ice maker, that's a good sign. Your motor switch is dirty. Locate and rub 1200-grit sandpaper between the points to clean carbon or corrosion off the contact surfaces. Fun fact: Points were the standard — and constantly failing components — in pre-80s automobile ignitions!
+
+7
+Mold Heater Failure
+During the ice maker's harvest cycle, a heater melts the ice cubes and allows them to eject. Disconnect the electrical connections and test for continuity. A resistance value between 60-80Ω is fine. Replace if the reading is out of specification and the mold heater isn't hot.
+
+8
+Thermostat Failure
+The thermostat is a temperature-activated switch that signals the start of a harvest cycle. Test for continuity while the thermostat is at 10F or lower. Continuity suggests the thermostat doesn't need replacing.
+
+9
+Frozen Motor Auger
+When the internal temperature of the freezer is too low and moisture is allowed into the compartment, the auger motor can freeze and will not be able to dispense ice.
+
+Test your auger motor for continuity. Values should read between 5-50Ω.
+By holding down the dispense lever, the motor will warm up and melt the ice stopping its rotation. This is not ideal and wears your motor due to hard starting conditions.
+You may be able to use a hairdryer to heat your motor or allow your freezer to return to room temperature.
+
+10
+Holding Switch Failure
+Locate the holding switch, and test for continuity between "C" and "NO" terminals. If there is no continuity with the switch open or closed, replace the switch.
+
+11
+Ice Maker Out of Ice
+In the event that your ice maker isn't making ice, then your machine will not be able to dispense anything. Follow this guide to troubleshoot that problem.
+
+Won't Dispense Water
+
+Introduction
+When your fridge won't dispense water, a part of why you purchased it disappears. Let's get the spring flowing.
+
+The Basics
+Your fridge won't dispense water. You can check these items right away:
+
+Your fridge is plugged in, and the power is on, as in the light comes on when you open the door. (Sorry, we have to ask. Amazingly, this gets overlooked!)
+Make sure the water is turned on and connected. Check both your household supply (Sorry again!) and the refrigerator supply.
+Make sure the inlet hose or tube from the refrigerator supply valve to the fridge is not kinked. Sometimes, the fridge gets moved, and the tube is kinked or crushed. Copper tubing is notorious for kinking and staying kinked. Soft tube will fold and kink. Stainless steel braid is a good idea here.
+Make sure the control pad is not locked (lit lock icon on the display). To undo, press and hold the lock button for 3-5 seconds. Also known as child lock mode.
+Change the water filter. Remember to purge the air after you do this; otherwise, you might get no ice or water.
+
+If you just changed the filter before it stopped working, this could be your problem.
+To purge, run the dispenser (if it will now run) and dispense about a gallon of water.
+Done all of these? Let's dig in.
+
+Causes
+
+1
+Recent Door Removal or Replacement
+This can cause no water (and often no Ice) if a connector is improperly plugged in or left disconnected. Sometimes, when you have to move your fridge, you have to remove the doors. And they don't get put back quite right.
+
+Check all the connectors up by the door hinge. Remove the screws and lift the hinge cover and check.
+
+All ok? Move to the next item.
+
+2
+Failed Door Switch
+On some models, if the doors are ajar, or the refrigerator thinks they are, the water will not dispense. Some models have mechanical switches; others have magnetically operated reed switches.
+
+Since these refrigerators, in general, have a door alarm, you might know if it thought the door was open, except that the alarm can be silenced. You can test the switches:
+
+Open one door
+Look near the top of the door for a plunger or button that the door presses against.
+Press the button and see if the interior light goes out. If it does, you know that switch works.
+If there is no apparent button, you have a magnetically operated switch. Get a small magnet.
+Hold it against the side of the long plastic cover part on the top of the fridge, about 3-5 inches from the hinge, on the part that faces the door when it's closed.
+See if the lights go out when you hold it there. You may need to move it around a bit.
+If the lights stay on, you likely have a bad door switch. That will keep your water dispenser from working.
+Door Switch okay? Move on to the next item. If it's broken, you will need to replace it.
+
+
+Tubing Issues
+Generally, the tubing installed on the fridge doesn't have kinking problems unless the fridge has been disassembled and reassembled incorrectly. Clogs are very rare. If you feel a little lost, check out Figuring Out Your Tubing in the Additional Information Section for tips on figuring out what goes to what..
+
+The first thing to check is the supply tubing to the door. You should take off the hinge cover on the door (located on the top of the refrigerator and inspect the tubing there.
+Occasionally, in reinstalling the cover, the tubing will get pinched.
+Since the tubing flexes a bit each time the door is opened, this can also cause it to move and pinch.
+You should also check the tubing inside the door panel. On many models, there is a door panel with a small reservoir and a solenoid valve behind it. That valve controls the water dispensing and also feeds the lower icemaker in the freezer compartment.
+You can also use household water pressure if you bypass the solenoid valves to make sure your tubing is clear. You can just get a straight-through coupling fitting and insert it in place of the valve, and connect the inlet and outlet tubes together. Have a container handy to catch the flow before you turn the water on.
+If everything is clear, go to the next step.
+
+
+Valve Issues
+
+A failed solenoid valve may be the most common reason your refrigerator does not dispense water. Your fridge usually has multiple valves, and the test for which one has failed is fairly straightforward but takes several steps.
+
+Valves can just wear out and while they might show a good resistance value (500-1500Ω) they may not be able to move the plunger and operate.
+
+You face two issues:
+
+The inlet valve failed, or
+You have a bad dispensing valve.
+There are often two valves that have to operate. One allows water to flow into your fridge, and the other allows water to flow to the proper device. Both must turn on and work right, or you will get nothing.
+
+If the main valve (pilot valve) where the water comes into the back of the fridge doesn't work, you may also experience no ice being produced.
+
+Take pictures of what you started with, and maybe even use masking tape to mark tubes and electrical connectors on the valves.
+
+You can check your valves all at once by disconnecting the outlets of the valves and then, with a container ready to catch the water, press the water dispensing paddle or switch.
+The valve nearest to the water supply should be disconnected first. If it flows reconnect its outlet and try dispensing again.
+Go to the next valve downstream if you can figure out which one it is.
+
+If you have a valve inside your refrigerator door and you need the door open for the valve test, you must make the refrigerator think the door is closed (probably with a magnet, as described above in the Failed Door Switch section).
+If the outlet doesn't operate at any point, it's a good bet your valve is bad. This tests the valves at the same time but can be messy. Frankly, it may be quicker to just replace the parts rather than try to test with all the complications involved. Before you do, check through the Wiring Issues section below.
+
+If the valves check out, go to the next section.
+
+5
+Electrical Issues
+Two main problems:
+
+You have failed internal wiring or connectors.
+You have a failed dispensing switch.
+Failed Wiring
+A common failure on these refrigerators is the in-door wiring harness. Since the wiring runs through a hole in the left door upper hinge, it gets flexed a lot and somewhat pulled on as the door is opened and shut. This commonly leads to wiring failures or loose connectors. If you replace the valves and you still don't get things to work, it's most likely the door wiring harness. This is difficult to check.
+
+A sign will be that the dispenser will work intermittently
+The dispenser may start to work when you move the door wiring around.
+If this is the case or you discover broken wires, the only recourse is a new door, or possibly you can replace the door foam unit.
+
+Switch Failure
+Another item to check is the dispenser microswitch. The following guide is an example from an LG refrigerator. Here it is.
+
+If the switch checks out, you are running out of possibilities. Go to the next item. You might not want to reinstall the dispenser quite yet.
+
+6
+PC Board Issues
+Your dispenser PC board is faulty.
+You have a failed main control board.
+That's all that's left, folks.
+
+Faulty Water Dispenser Control Board
+An electronic control board controls water dispensing. Can you still dispense ice? Do the lights and buttons on the controls still function?
+
+If you answered yes, it's unlikely that the dispenser control board is the problem.
+If you answered no, Test if your control board is receiving power from the supply.
+If there's power to the board, and the dispenser system isn't working go to the next item.
+
+Faulty Main Control Board
+After all other troubleshooting has been completed you may find the main control board might be defective.
+
+Makes Humming Noise
+
+Introduction
+Your refrigerator makes humming noises as part of normal operation, but sometimes the volume or duration increases a lot. Let's look at some possible causes after we look at what is normal.
+
+Normal Sounds
+Your refrigerator will make some noises as it operates. Sometimes, what is normal might not sound that way.
+
+Here are the things that normally hum, usually not too noticeable: the ice maker, the ice dispensing system, the evaporator fan, and the condenser fan.
+
+The compressor makes a noticeable low hum. Sometimes, the hum grows louder when the refrigerator has to cool down more, like after a defrost cycle.
+
+Changes in the humming can happen. For example, you may have moved your fridge from your kitchen to a different location, like a garage.
+
+Changing the cabinet work or flooring can make your fridge sound louder.
+
+Humming can also be amplified by cabinet work if the fridge is touching it.
+
+If nothing here applies, move to the causes.
+
+Causes
+
+1
+Out of Level Fridge
+A fridge out of level might also make strange noises. Level your fridge.
+
+Start by adjusting the front feet. Use a bubble level and make sure your fridge is level side-to-side.
+Tilt the fridge back slightly. This will allow doors to close on their own.
+
+2
+Ice Maker Failure
+Your Ice maker may hum more loudly if it is struggling to operate properly. You may notice that the ice maker isn't producing ice. Possibly, the mold heater is failing, and the unit can't remove the cubes easily, and it gets noisy. You might also find that the tray drive on flip-over and twist units is failing, and it gets very noisy when it tries to empty the cubes.
+
+The best way to check this is to observe your fridge closely (especially listen) when it is trying to produce ice. If you hear the unusual humming at that point, you have probably found the issue.
+
+Here is a Refrigerator Ice Makers in case a replacement is needed.
+
+The water inlet valve can fail as well and sometimes makes a louder hum when that is occurring, especially if the plunger is jammed. You may get no ice production or very small pieces because the valve won't open properly. Here is a guide from one model showing how to replace it.
+
+Here is a link to some Refrigerator Valves for replacement.
+
+If the ice-making system checks out, go on to the next item.
+
+3
+Ice and Water Dispensing System Failure
+Sometimes, an ice block can form, and the auger can't break it free. Then, you will likely hear a humming noise each time it tries to dispense. You should check the ice bucket for a clog and break it up with a wooden implement or use a steamer or warm water to melt it.
+
+Also, the auger may be bent, or the motor can fail and not start, although it can hum.
+
+Another problem can be the water inlet valve for the water dispensing system. This valve can also fail and make a humming noise. Often, it may continue to work for some time, but the noise lets you know something is going wrong.
+
+Many models combine the valve for controlling water to the ice maker(s) with one for controlling water for the water dispenser. Others use a single valve for controlling water flow to the fridge and then have valves that feed the other components. All of these can hum, so take note of what is going on when you hear the hum.
+
+If the dispensing system checks out, go on to the next item.
+
+4
+Evaporator Fan Failure
+Listen to where the humming is coming from. Does it sound like it is inside the Refrigerator compartment or Freezer compartment?
+
+If the hum comes from another location, skip this and go down to Condenser Fan Failure.
+
+Ice, bad bearings, and electrical failures can all cause the evaporator fan to start making a humming sound.
+
+The fan blades may start striking ice build-up because of a failed defrost system. Running a forced defrost cycle is a good idea to see if there is just too much ice. You can look at the back wall of the freezer; if there is ice on the back wall, there is likely ice in the evaporator area, which may impede the fan.
+
+On Twin-Cool units, the evaporator fan in the back of the fresh food (refrigerator) compartment can commonly rub against ice buildup (loud) as they are prone to develop ice on the fresh food evaporator near the evaporator fan. A forced defrost is a good first step. Other issues:
+
+Sometimes, the motor may be jammed with ice and may hum.
+The fan blades can strike ice and make a louder humming sound. (usually very loud and shuts down when the Fresh Food doors are opened, especially on dual evaporator fridges)
+
+The sound of failed bearings on the motor will make a very audible hum.
+The fan may be unable to start and will hum instead. Replace it if this occurs.
+Here's a link to refrigerator parts to find evaporator fan motors for various models.
+
+Here's a guide for an LG refrigerator evaporator fan motor replacement. Other makes are similar.
+
+Here are a couple of guides for Whirlpool Evaporator Fan replacement:
+
+Newer models
+
+Older Models
+
+And a guide for Samsung fresh food (refrigerator) compartment evaporator fan.
+
+If these things check out, go on to the next item.
+
+
+
+5
+Condenser Fan Failure
+Occasionally, the motor or its bearings start to fail, and the fan becomes much louder. Sometimes, debris may make its way close to the fan and create a humming noise when the blades strike it. If the fan fails entirely, you likely won't have much sound at all since the unit will shut down the compressor because of thermal overload.
+
+Here is a guide for replacing the condenser fan motor on an LG refrigerator.
+
+Here's a link to Refrigerator Parts, where you can search for Condenser Fans
+
+If things checked out, go on to the next step.
+
+6
+Compressor Failure
+Abnormal compressor sounds, like loud humming, occur when the compressor never slows down or stops. Many compressors are set up to run continuously but not at a high setting. If the compressor is continuously running more loudly, you should check your refrigerator for some of these items; some aren't really compressor failures, but the compressor will be affected as far as making noise. Some will hum when they can't start.
+
+Excessive Frost
+If you see frost building on the rear panel of your freezer, it suggests a failure in the defrost system. The evaporator probably has an accumulation of frost or ice. These will impede airflow, and the compressor will work harder trying to cool the freezer properly. You probably have a failed defrost system.
+
+Refrigerant Leak
+This is harder to spot, but you might hear a slight hiss right after the compressor shuts off (if it ever does) or, more commonly, see oil on portions of the refrigerant tubing near the compressor.
+
+When you remove the cover of your evaporator, you might see frost on your evaporator that only covers a portion of the coils. Usually, the freezer and refrigerator will be showing higher temperatures as well. You will likely hear the compressor running more.
+
+Refrigerant leaks need professional assistance. If you don't see any issues go on to the next item.
+
+Sealed System Plugged
+There may be debris in your sealed system so that refrigerant can't flow. This is a job for a qualified technician. Usually, there will be little or no cooling in the refrigerator if this is the case.
+
+This can occur if a refrigerator is moved improperly. Tipping many refrigerators to the side will allow compressor lubricant to get into the capillary tube, and once there, it is very difficult to move it through.
+
+If you have checked these things and found nothing, you should consult an appliance repair professional.
+
+Has Freezer Leaking Water Into Fridge
+
+Introduction
+This sort of leak usually comes about because condensate from the freezer is not able to flow down the condensate drain. Here's what's supposed to happen:
+
+The condensate is the water vapor in the air) that condenses onto the evaporator coils in your top-mount freezer. (think of the outside of a glass of ice water)
+The condensate turns into a sort of frost (also called rime ice) on the coils (they're below freezing).
+The defrost system runs periodically and melts the condensate ice, and the water drips into a funnel-like device under the evaporator, almost always metal.
+The "funnel" drains through a tube down into a tray under the refrigerator, where it evaporates.
+This problem doesn't happen in side-by-side or bottom freezer models, as the water can't leak up or sideways. (Gravity)
+
+The problem is often caused by a condensate or evaporator drain blocked by ice.
+
+Ice forming in places where it won't drain properly when it melts will also cause this.
+
+Occasionally, an ice maker can leak and cause this, but the main problem will be no drainage, even if the ice maker is what's leaking.
+
+When these things happen, the condensate spills over from the funnel device or misses it entirely and goes down the damper vents into the refrigerator below. Now you have a leak.
+
+Causes
+1
+Excessive Ice Buildup
+Open your freezer and look at the rear portion of the freezer. Do you see a lot of ice crystals formed on the back wall of the freezer? This is a usual symptom of excessive ice buildup. At this point, manually defrosting your freezer will probably be the most effective approach. Some units have forced defrost cycles, but this isn't as likely in a top-mount freezer unit.
+
+Use a steamer to melt the ice on the outside of the evaporator cover if there is any. A steamer is the safest and most effective way to remove ice in your freezer. Strongly avoid using a hair dryer, and do not use a heat gun to melt the ice. A steamer is far more efficient.
+An alternative is to use bowls of hot water in the freezer compartment. This is slow but very safe and doesn't require additional equipment.
+When the rear panel (evaporator cover) is clear of ice, or if there isn't any excess ice, unfasten it and move it out of the way. Take care, as there may be items still attached to the cover, like a fan or a thermistor (temperature sensor).
+
+A wet-dry vacuum set up to remove water can be used to remove standing water and pieces of ice that have been dislodged.
+Get some towels or rags to absorb the water in the freezer from the melting ice, as you don't want more in the fridge.
+You should also put a towel down in the fridge where the water is coming in so it doesn't get wetter.
+Now, use your steamer to melt the ice on the evaporator coils. If there isn't any, check for an ice plug in the condensate drain.
+Try and pour some hot water down the drain hole.
+Use a blunt wooden dowel to probe.
+No ice? Move on to the next main item.
+
+2
+Debris in the Condensate Drain
+If there's no ice, then the next issue is to remove the likely clog of material in the condensate drain tube. You can use a piece of flexible wire with the end blunted so it won't harm the plastic drain tube. #14 or #16 AWG solid copper is great for this.
+
+You can also try a wet-dry vacuum and, try and remove the clog from the top. Don't try from the bottom, as you might lodge the clog more firmly. If you can get a helper to probe from the bottom with the wire, you may dislodge it so that it goes back up the tube.
+
+This may not work because the tube is small in diameter. Compressed air may dislodge the item, but use low pressure and short puffs from the bottom. Items like peas, beans, hazelnuts, peanuts, and the like are perfect drain pluggers. The nuts, especially, will stay put and not rot away.
+
+3
+Leaking Ice Maker
+This is the other main possibility. Since it is somewhat less common to find top freezer models with ice makers, we've listed the possibilities in the order you see.
+
+The sign of a leaking ice maker will be ice all over the bottom of the freezer. Since the ice maker usually leaks when filling or from a slight overflow, the water often freezes before it can run into the fridge. You will likely notice water droplets have frozen on the side of the freezer below the ice maker and almost certainly ice inside the ice maker itself.
+
+Things to check:
+  
+Is the refrigerator level?
+Is the ice maker level?
+These first two will probably result only in very small leaks as the volume involved is very small. You can check both with a small level.
+
+Is the ice maker overfilling?
+
+This is more likely the source, along with a frozen fill tube partially blocked with ice, causing water to go where it shouldn't. Here's a link to a page for a leaking Whirlpool Ice Maker. The same principles apply but look for the items listed above for more on fixing the problem.
+
+Ice Maker Only Crushing Ice
+
+Introduction
+If you're only dispensing crushed ice from the machine, verify the following.
+
+Consider resetting your ice maker first.
+
+Causes
+1
+Machine is Set to Crushed Ice
+This is a first step and low level sanity check. Make sure your machine is set to make cubed ice.
+
+2
+Ice is Clumped in Ice Bucket
+Pull the ice bin out and removed any clumped ice. Use warm water to melt any stuck ice, then dry the bin. Replace the bin, and allow your ice maker to make ice again, then try the dispenser.
+
+3
+Ice Flap Malfunction
+When ice is requested, a flap opens which allows for cubed ice to move out whole. If an ice cube becomes trapped in the flap or behind the reservoir, then the ice will not dispense. This can also be seen as very slow crushed ice dispensing.
+
+Check for ice behind the bucket. If no ice cubes were behind the bucket, remove the bucket and try dispensing ice.
+After shutting the door and depressing the lever, you should hear a loud snapping noise. In the event you don't hear a snap, your flap will need servicing. If you hear a snap, return the bucket and dispense cubed ice again.
+While the bin is out, check the bottom for a long metal wire. This wire fits into a square 1" hole in the back of the freezer. This mechanism and arm is what controls dispensing of solid cubes. In the hole is a horizontal bar about 1/4" in diameter.
+
+Push down the horizontal bar.
+If you remove the ice bin, reset bar each time.
+
+Ice Maker Making Cloudy Ice Cubes
+
+Introduction
+Ice makers normally make clear and cold ice cubes. You may not notice that they’ve gradually gotten cloudy. What you may notice is that the cubes are speckled with dark dots. If either of these strange conditions exist, follow these troubleshooting steps below to get your ice back to normal.
+
+First Checks
+Have you recently installed a fridge or a new water filter? Refrigerator filters are normally replaced every 6 months. The water system then needs flushing after a filter installation or replacement.
+
+Using a rigid container, depress the water dispenser for five seconds, and then release it for five seconds. Repeat this process until water flows steadily and all air has been purged.
+Run the water until it’s clear. Filters can deposit some of their internal media and discolor or change the taste of the water. Irrigate plants with this first batch of filtered water.
+Samsung Fridge
+A normal ice cube from a Samsung fridge should be a cloudy white color and be shaped like an orange slice. Samsung ice makers use rapid freezing technology which traps small amounts of minerals, oxygen, and nitrogen inside the ice cube, giving it a cloudy appearance. Therefore, it's normal for the ice to be white and foggy.
+
+Causes
+
+1
+Old or Faulty Water Filter
+The overall quality of your water can contribute to cloudy ice cubes.
+
+The minerals in your water are not harmful and are more common in areas with hard water. These minerals, usually calcium, and magnesium, will lead to cloudiness in the ice.
+
+If you don't have a water softener then you probably have hard water, which has higher mineral levels.
+
+Consider using filtered water or a water purification system to improve water quality.
+If your fridge has a water filter, replace the filter every 6 months.
+Flush the air from the new filter.
+2
+Temperature and Freezing Rate
+When water freezes slowly or at inconsistent temperatures, impurities are moved to the center of the ice cube, leading to cloudiness.
+
+Rapid freezing in a well-functioning freezer usually minimizes this effect.
+
+3
+Dirt in the Water Supply
+Dirt in the water supply is sometimes the source of speckled water. If there was work on water supply lines in your neighborhood, you can flush a few gallons through to clean it out. Contact your plumber if this doesn't work.
+
+4
+Damaged Ice Bucket
+A damaged ice bucket may lead to specks of plastic or other impurities clouding your ice mix. Replace the bucket if it seems aged or cracked.
+
+ Ice Maker Making Hollow, Small, or Mushy Ice Cubes
+
+Introduction
+Depending on the style of ice maker your ice may be all different kinds of shapes: cubes, half-crescent, tulips, etc. When your ice is no longer produced in its normal form, consider the fixes below.
+
+First Steps
+Have you recently installed a fridge or new water filter? Refrigerator filters are normally replaced every 6 months. The water system then needs flushing after a filter installation or replacement.
+
+Using a rigid container, depress the water dispenser for five seconds, and then release for five seconds. Repeat this process until water flows steadily and all air has been purged.
+Run the water until it’s clear. Filters can deposit some of their internal media and discolor or change the taste of the water. Irrigate plants with this first batch of filtered water.
+Causes
+
+1
+Out of Level Fridge
+A fridge out of level may refuse to cooperate or cool effectively. It might also make strange noises. Also, when the ice maker is out of level the tray will fill unevenly and some of the cubes will come out small or hollow. Level your fridge.
+
+Start by adjusting the front feet. Use a bubble level — you may have one on your phone — and correct any side-to-side wonkiness in the fridge.
+Tilt the fridge back slightly. This will allow doors to close on their own, increase efficiency and prevent ice maker issues.
+
+2
+Low Water Pressure
+Your refrigerator and ice maker require a certain amount of water pressure to work. Low water pressure is any value under 20 psi, though most appliances need between 35-120 psi.
+
+If you’re using reverse osmosis (RO) filtration, the pressure supplied to the RO system must be at least 40-60 psi.
+
+If pressure is low, first check the RO sediment filter.
+The RO storage tank may have to refill as well. This is usually the case if you just dispensed a lot of water.
+There are a few other reasons why water pressure may be too low. Read on.
+
+3
+Water Supply Valve Clogged or Not Fully Open
+If you have hard water, expect a blockage in your water supply plumbing. Lime and calcium deposits will slowly clog your water inlet valve or lines, restricting flow.
+
+Traceback where your house water supply enters the refrigerator.
+
+Check this valve and make sure it’s fully open.
+If it was open, you can close and disconnect the hose to inspect that the screen located inside the valve is not clogged.
+The same goes for a saddle valve. A saddle valve mounts to a copper pipe and taps a line for fridge water. Make sure the valve is opened all the way.
+4
+Faulty Water Inlet Valve
+If the temperature is correct but the ice maker won’t work, the water inlet valve might be defective. The water inlet valve is an electrically-controlled mechanical valve that opens to supply water to the dispenser and ice maker. If the water inlet valve is defective, or if it has insufficient pressure, it won’t allow water to flow through. As a result, the ice maker won’t make ice.
+
+The valve requires at least 20 psi to function properly.
+Make sure that the water pressure to the valve is at least 20 psi. Close the water inlet valve, and then disconnect the water inlet hose. Hold the hose over a bucket, and open the valve.
+If the water pressure is sufficient, use a multimeter to check for continuity to the water inlet valve.
+A water inlet valve should read a resistance value between 500Ω- 1.5kΩ. Outside of this range suggests failure.
+If the water inlet valve has sufficient pressure and is getting power, but the ice maker won’t fill with water to make ice, replace the water inlet valve. Do not disassemble and reassemble, since this valve is prone to leaking.
+5
+Ice Maker Water Level Needs Adjustment
+After the water inlet valve has filled the ice trays, inspect their level.
+
+If the level is not uniform for the tray, consider adjusting the water inlet valve.
+See your owner’s manual to change the ice maker's water level.
+This procedure normally looks like turning an adjustment screw on the ice maker.
+6
+Kinks in the Line
+If you've recently moved your refrigerator, double-check to make sure the water supply line doesn't have any kinks in it. This is also the ideal time to inspect the line for clogs.
+
+Remove hoses and clear any clogs.
+Replace hoses if they are frayed, or leaking.
+7
+Faulty Cycling Thermostat
+This thermostat monitors the temperature in the ice maker and determines the appropriate level for ice production, and also cycles on and off the ice maker. If you're experiencing intermittent ice production or no ice cycling, it's worth testing this component.
+
+Remove your ice maker, and then remove the control head unit.
+On the backside of the unit, you'll find the thermostat pins.
+To determine if the thermostat is the problem, you'll have to use a multimeter to test continuity. Testing the thermostat at room temperature should read 0Ω.
+Leaving the thermostat in the freezer for several hours and then testing will result in a different reading. Between 16 deg F (-9 deg C) and -4 deg F (-20 deg C), the thermostat will read a value of OL or open loop.
+If your thermostat doesn't behave in this way, it will need to be replaced.
+
+8
+Temperature Too High
+Your fridge is happiest in a certain temperature range. Make sure your fridge isn't too hot or too cold externally and internally.
+
+Samsung
+When the operating temperature of the fridge is above 38 degrees Fahrenheit (4 degrees Celsius) and the freezer is above 12 degrees Fahrenheit (0 degrees Celsius) then the lights on the panel will flash as an alert.
+
+Place a thermometer in ice cream or between already frozen food. Close the door and wait 12 hours before taking the temperature.
+Adjust the temperature, and close the doors to allow the refrigerator to return to proper conditions.
+The freezer is usually set to 0 degrees Fahrenheit (-18 degrees Celsius).
+You may want to take this time and check the door seal. A faulty seal will lose energy and leak cold air out while letting in hot and humid air.
+
+9
+Faulty Ice Maker Assembly
+If the ice maker is not working it could be that the ice maker assembly itself is defective. There are several components in the control module of the ice maker that can fail, and most are not sold separately. Also, ice makers have a relatively short lifespan, and may not always be worth fixing.
+
+If other, simpler parts like the water inlet valve or shut-off arm have been ruled out, and the only thing left is the ice maker itself, replace it as a unit.
+iFixit sells popular ice maker assemblies.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

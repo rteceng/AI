@@ -1,0 +1,73 @@
+
+
+
+python -m pip install gradio
+python -m pip install nbconvert
+
+
+jupyter nbconvert --to script agent.ipynb
+
+--------------------------------------
+in python file last line for gradio
+-------------------------------------
+
+import gradio as gr
+
+def chat(message, history):
+    try:
+        return ask(message, thread="web")
+    except Exception as e:
+        return f"Sorry, something went wrong: {e}"
+
+demo = gr.ChatInterface(
+    fn=chat,
+    title="My AI Assistant",
+    description="Ask about weather, math, trips, trains and buses, or web research.",
+    examples=[
+        "What's the weather in Sydney?",
+        "What is 6 * 7 + 17?",
+        "Research the capital of Australia and write a short report",
+    ],
+)
+
+if __name__ == "__main__":
+    demo.launch()
+
+    _____________________________________________________________________________________________________________
+
+    python -m pip install streamlit
+
+    convert app.python
+
+    import uuid
+import streamlit as st
+
+st.set_page_config(page_title="My AI Assistant", page_icon="🤖")
+st.title("My AI Assistant")
+
+# keep one thread id and the chat history per browser session
+if "thread" not in st.session_state:
+    st.session_state.thread = str(uuid.uuid4())
+if "history" not in st.session_state:
+    st.session_state.history = []
+
+for role, text in st.session_state.history:
+    with st.chat_message(role):
+        st.markdown(text)
+
+if prompt := st.chat_input("Ask about weather, math, trips, trains or research..."):
+    st.session_state.history.append(("user", prompt))
+    with st.chat_message("user"):
+        st.markdown(prompt)
+
+    with st.chat_message("assistant"):
+        with st.spinner("Thinking..."):
+            try:
+                answer = ask(prompt, thread=st.session_state.thread)
+            except Exception as e:
+                answer = f"Sorry, something went wrong: {e}"
+        st.markdown(answer)
+    st.session_state.history.append(("assistant", answer))
+
+
+    streamlit run streamlit_app.py
